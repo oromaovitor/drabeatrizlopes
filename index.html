@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dra. Beatriz Lopes · Medicina Regenerativa e Capilar · Rio e Niterói</title>
-<meta name="description" content="Dra. Beatriz Lopes, médica (CRM 52-112711-0). Saúde integral, reposição hormonal, queda de cabelo e composição corporal em Ipanema, Niterói e online para todo o Brasil.">
+<meta name="description" content="Dra. Beatriz Lopes, médica (CRM 52-112711-0). Medicina sob medida: saúde integral, reposição hormonal, queda de cabelo, composição corporal e suplementação individualizada em Ipanema, Niterói e online.">
 <meta name="theme-color" content="#EFEEEA">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/dra-beatriz-lopes-medica-sorrindo-900.webp" imagesrcset="assets/img/dra-beatriz-lopes-medica-sorrindo-560.webp 560w, assets/img/dra-beatriz-lopes-medica-sorrindo-900.webp 900w" imagesizes="(max-width:760px) 72vw, 460px" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/dra-beatriz-lopes-retrato-900.webp" fetchpriority="high">
 
 <script type="application/ld+json">
 {
@@ -78,6 +78,7 @@ section{position:relative}
 .btn{display:inline-flex;align-items:center;gap:.75em;min-height:52px;padding:.5em .6em .5em 1.4em;border-radius:99px;background:var(--ink);color:var(--off);text-decoration:none;font-weight:600;font-size:.98rem;border:0;transition:background .2s var(--ease-out),scale .15s var(--ease-out),box-shadow .3s var(--ease-out);box-shadow:0 10px 30px -12px rgba(95,104,214,.55)}
 .btn .ar{width:38px;height:38px;border-radius:50%;background:var(--lilas);color:var(--ink);display:grid;place-items:center;flex:none;transition:translate .25s var(--ease-out)}
 .btn .ar svg{width:16px;height:16px}
+.btn .ar svg.sym-static{width:100%;height:auto}
 .btn:active{scale:.97}
 .btn-ghost{background:transparent;color:var(--ink);box-shadow:none;padding:.5em 1.2em;border:1px solid rgba(63,57,59,.25)}
 .btn-ghost .ar{display:none}
@@ -142,10 +143,10 @@ section{position:relative}
 .hero .crm{font-size:.8rem;color:var(--ink-2);margin-top:14px;letter-spacing:.02em}
 
 .hero-art{position:relative;aspect-ratio:1;width:min(100%,520px);justify-self:center}
-.aura{position:absolute;border-radius:50%;pointer-events:none;filter:blur(30px);will-change:transform}
-.hero-art .aura{inset:-14%;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.95) 0 22%,rgba(192,183,246,.95) 42%,rgba(139,149,238,.7) 58%,rgba(232,188,209,.45) 70%,transparent 74%);animation:breathe 9s ease-in-out infinite}
+.aura{position:absolute;border-radius:50%;pointer-events:none;will-change:transform}
+.hero-art .aura{inset:-14%;background:radial-gradient(closest-side,rgba(255,255,255,.95) 0 28%,rgba(192,183,246,.92) 50%,rgba(139,149,238,.6) 68%,rgba(232,188,209,.28) 84%,transparent 100%);animation:breathe 9s ease-in-out infinite}
 @keyframes breathe{0%,100%{transform:scale(.94)}50%{transform:scale(1.05)}}
-.liquid{position:absolute;inset:-12%;width:124%;height:124%;pointer-events:none;overflow:visible;filter:drop-shadow(0 30px 40px rgba(95,104,214,.28))}
+.liquid{position:absolute;inset:-12%;width:124%;height:124%;pointer-events:none;overflow:visible}
 .no-js .liquid{display:none}
 .js .photo-circle{opacity:0}
 .photo-circle{position:absolute;inset:11%;border-radius:50%;overflow:hidden;background:#dcd8e8;box-shadow:0 30px 80px -30px rgba(95,104,214,.6),inset 0 0 0 1px rgba(255,255,255,.4)}
@@ -188,7 +189,7 @@ section{position:relative}
 .pilares{background:var(--white)}
 .p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .p-card{position:relative;border-radius:var(--r);padding:26px 24px 24px;min-height:410px;display:flex;flex-direction:column;text-decoration:none;overflow:hidden;isolation:isolate;background:var(--off);transition:translate .35s var(--ease-out),box-shadow .35s var(--ease-out)}
-.p-card .orb{position:absolute;left:50%;top:44%;width:120%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;z-index:-1;filter:blur(26px);opacity:.95;transition:scale .8s var(--ease-out)}
+.p-card .orb{position:absolute;left:50%;top:44%;width:120%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;z-index:-1;opacity:.95;transition:scale .8s var(--ease-out)}
 .p-card[data-c="b"] .orb{background:radial-gradient(circle,#fff 0 12%,var(--lilas) 36%,var(--lav) 58%,transparent 70%)}
 .p-card[data-c="c"] .orb{background:radial-gradient(circle,#fff 0 12%,var(--rosa) 36%,var(--lilas) 58%,transparent 70%)}
 .p-card[data-c="a"] .orb{background:radial-gradient(circle,#fff 0 12%,var(--azul) 36%,var(--lav) 58%,transparent 70%)}
@@ -224,7 +225,7 @@ section{position:relative}
 /* ---------- frase cinética ---------- */
 .kinetic{height:230svh;background:var(--ink);color:var(--off)}
 .kinetic .stage{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:clip}
-.kinetic .stage .aura{width:70vmin;height:70vmin;left:50%;top:50%;translate:-50% -50%;background:radial-gradient(circle,rgba(139,149,238,.55),rgba(232,188,209,.25) 50%,transparent 70%);filter:blur(40px)}
+.kinetic .stage .aura{width:70vmin;height:70vmin;left:50%;top:50%;translate:-50% -50%;background:radial-gradient(circle,rgba(139,149,238,.55),rgba(232,188,209,.25) 50%,transparent 70%)}
 .kinetic p{font-family:var(--serif);font-size:clamp(2.6rem,7.4vw,7.6rem);line-height:1.02;text-align:center;margin:0;width:min(14ch,92vw);position:relative;letter-spacing:-.02em}
 .kinetic .w{display:inline-block;white-space:nowrap}
 .kinetic .ch{display:inline-block;will-change:transform}
@@ -281,23 +282,22 @@ section{position:relative}
 .capilar h2{font-size:clamp(2.3rem,4.4vw,4rem);margin:.35em 0 .45em}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
 .tags span{font-size:.8rem;padding:.4em .85em;border-radius:99px;background:var(--off);border:1px solid rgba(63,57,59,.12)}
-.lens-box{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:5/4;background:#e9dde6;touch-action:pan-y;cursor:none;box-shadow:0 30px 70px -40px rgba(63,57,59,.6)}
-.lens-box canvas{position:absolute;inset:0;width:100%;height:100%}
-.lens-box .base{filter:blur(2.2px) saturate(.75)}
-.lens{position:absolute;left:0;top:0;width:180px;height:180px;border-radius:50%;pointer-events:none;box-shadow:0 0 0 3px rgba(250,249,246,.95),0 0 0 4px rgba(95,104,214,.5),0 20px 40px -10px rgba(63,57,59,.55);overflow:hidden;will-change:transform}
-.lens canvas{width:100%;height:100%}
-.lens::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.35),transparent 45%)}
-.lens-tip{position:absolute;left:16px;bottom:14px;background:rgba(250,249,246,.88);border-radius:99px;padding:.45em .9em;font-size:.8rem;font-weight:500;pointer-events:none;transition:opacity .4s}
-.lens-cap{position:absolute;right:14px;top:14px;background:rgba(63,57,59,.82);color:var(--off);border-radius:99px;padding:.35em .8em;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;pointer-events:none}
+.scope{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#e8e6ea;box-shadow:0 40px 80px -45px rgba(63,57,59,.6);cursor:none;touch-action:pan-y}
+.scope img{width:100%;height:100%;object-fit:cover}
+.scope-lens{position:absolute;left:0;top:0;width:170px;height:170px;border-radius:50%;pointer-events:none;background-repeat:no-repeat;box-shadow:0 0 0 3px rgba(250,249,246,.95),0 0 0 4px rgba(95,104,214,.45),0 24px 50px -12px rgba(30,20,40,.6);will-change:transform;opacity:0;transition:opacity .5s var(--ease-out)}
+.scope-lens.on{opacity:1}
+.scope-lens::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.4),transparent 42%)}
+.lens-tip{position:absolute;left:16px;bottom:14px;background:rgba(250,249,246,.9);border-radius:99px;padding:.45em .9em;font-size:.8rem;font-weight:500;pointer-events:none;transition:opacity .4s}
+.lens-cap{position:absolute;right:14px;top:14px;background:rgba(63,57,59,.78);color:var(--off);border-radius:99px;padding:.35em .85em;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;pointer-events:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .capilar .vaga{width:clamp(70px,8vw,110px);aspect-ratio:325/287}
-@media (max-width:860px){ .capilar .grid{grid-template-columns:1fr} .lens-box{touch-action:none;cursor:auto} .lens{width:140px;height:140px} }
+@media (max-width:860px){ .capilar .grid{grid-template-columns:1fr} .scope{cursor:auto;max-width:520px} .scope-lens{width:124px;height:124px} }
 
 /* ---------- hormonal ---------- */
 .hormonal{background:var(--off);overflow:clip}
 .hormonal .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
 .hormonal h2{font-size:clamp(2.3rem,4.6vw,4.2rem);margin:.35em 0 .45em}
 .poster{position:relative;border-radius:var(--r);aspect-ratio:4/5;background:var(--white);display:grid;place-items:center;overflow:hidden;isolation:isolate;max-width:480px;width:100%;justify-self:center}
-.poster .aura{left:11%;top:14%;width:78%;aspect-ratio:1;background:radial-gradient(circle,#fff 0 10%,var(--rosa) 35%,var(--lilas) 58%,transparent 72%);filter:blur(22px);animation:breathe 8s ease-in-out infinite;z-index:-1}
+.poster .aura{left:11%;top:14%;width:78%;aspect-ratio:1;background:radial-gradient(circle,#fff 0 10%,var(--rosa) 35%,var(--lilas) 58%,transparent 72%);animation:breathe 8s ease-in-out infinite;z-index:-1}
 .poster .t{position:absolute;top:8%;font-family:var(--serif);font-style:italic;font-size:clamp(2.4rem,4vw,3.4rem);color:var(--lav-d)}
 .poster .m{position:absolute;font-size:.95rem;color:var(--ink-2)}
 .poster .vaga{position:absolute;bottom:9%;width:22%;aspect-ratio:325/287}
@@ -321,21 +321,41 @@ section{position:relative}
 .nutri b{font-family:var(--serif);font-weight:400;font-size:1.25rem}
 @media (max-width:860px){ .corpo .grid{grid-template-columns:1fr} .corpo .ph{order:-1;max-width:400px;width:86%;justify-self:end} .corpo .ph .vaga{left:-16%} }
 
-/* ---------- respire ---------- */
-.respire{background:var(--ink);color:var(--off);text-align:center;overflow:clip}
-.respire .orb-wrap{position:relative;width:min(78vw,420px);aspect-ratio:1;margin:0 auto 34px;display:grid;place-items:center}
-.respire .orb{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fff 0 8%,var(--lilas) 30%,var(--lav) 52%,rgba(232,188,209,.5) 64%,transparent 72%);filter:blur(18px);animation:breath 10s ease-in-out infinite;animation-play-state:paused}
-.respire.live .orb,.respire.live .w-in,.respire.live .w-out{animation-play-state:running}
-@keyframes breath{0%{transform:scale(.62)}40%{transform:scale(1.04)}50%{transform:scale(1.04)}100%{transform:scale(.62)}}
-.respire .word{position:relative;font-family:var(--serif);font-style:italic;font-size:clamp(2rem,5vw,3.2rem);color:var(--ink);display:grid}
-.respire .word span{grid-area:1/1}
+/* ---------- respire (vibes) ---------- */
+.respire{position:relative;min-height:100svh;display:grid;align-content:start;color:#fff;overflow:clip;background:#1d4f8f}
+.respire .bg{position:absolute;inset:0}
+.respire .bg img{width:100%;height:112%;object-fit:cover;object-position:60% 40%;will-change:transform}
+.respire .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,30,64,.55) 0%,rgba(18,30,64,.18) 42%,transparent 62%),linear-gradient(90deg,rgba(18,30,64,.35),transparent 55%)}
+.respire .wrap{position:relative;z-index:1;padding-top:clamp(110px,14vh,160px);padding-bottom:60px}
+.respire .eyebrow{color:rgba(255,255,255,.85)}
+.respire h2{font-size:clamp(2.6rem,5.6vw,5.4rem);max-width:9.5em;margin:.3em 0 .35em;text-shadow:0 2px 30px rgba(10,20,50,.25)}
+.respire h2 em{color:#fff}
+.respire p{max-width:30em;color:rgba(255,255,255,.9);text-shadow:0 1px 16px rgba(10,20,50,.35)}
+.breath{display:inline-flex;align-items:center;gap:14px;margin-top:10px}
+.breath .ring{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.9);animation:breath 10s ease-in-out infinite;animation-play-state:paused}
+@keyframes breath{0%{transform:scale(.6)}40%,50%{transform:scale(1.15)}100%{transform:scale(.6)}}
+.breath .word{display:grid;font-family:var(--serif);font-style:italic;font-size:1.5rem}
+.breath .word span{grid-area:1/1}
 .w-in{animation:win 10s ease-in-out infinite;animation-play-state:paused}
 .w-out{animation:wout 10s ease-in-out infinite;animation-play-state:paused}
+.respire.live .ring,.respire.live .w-in,.respire.live .w-out{animation-play-state:running}
 @keyframes win{0%,40%{opacity:1}48%,96%{opacity:0}100%{opacity:1}}
 @keyframes wout{0%,44%{opacity:0}52%,92%{opacity:1}100%{opacity:0}}
-.respire h2{font-size:clamp(2.2rem,4.4vw,3.8rem);max-width:15em;margin:0 auto .4em}
-.respire h2 em{color:var(--lilas)}
-.respire p{color:rgba(239,238,234,.75);max-width:34em;margin-inline:auto}
+@media (max-width:760px){
+  .respire{display:flex;flex-direction:column;min-height:0;background:linear-gradient(170deg,#2a63ad,#1c4683)}
+  .respire .wrap{order:-1;padding-top:96px;padding-bottom:34px}
+  .respire .bg{position:relative;inset:auto;aspect-ratio:4/5;overflow:hidden}
+  .respire .bg img{position:absolute;inset:-6% 0 auto 0;height:112%;object-position:62% 30%}
+  .respire .veil{display:none}
+  .respire h2{max-width:8em}
+}
+@media (min-width:761px){
+  .respire{grid-template-columns:1fr 1fr;align-content:stretch;background:linear-gradient(165deg,#2a63ad 0%,#1c4683 55%,#3F393B 130%)}
+  .respire .bg{position:relative;inset:auto;grid-column:2;grid-row:1;overflow:hidden;min-height:100svh}
+  .respire .bg img{position:absolute;inset:-6% 0 auto 0;height:112%;object-position:50% 40%}
+  .respire .veil{display:none}
+  .respire .wrap{grid-column:1;grid-row:1;width:auto;margin:0;align-self:center;padding:120px clamp(30px,5vw,80px) 80px max(var(--gut),calc((100vw - var(--max))/2))}
+}
 
 /* ---------- procedimentos (pilha) ---------- */
 .procs .head-row{margin-bottom:30px}
@@ -349,7 +369,7 @@ section{position:relative}
 .card p{color:var(--ink-2);max-width:30em;font-size:.97rem}
 .card .btn{align-self:flex-start;margin-top:10px}
 .card .vis{position:relative;display:grid;place-items:center}
-.card .vis .aura{width:80%;aspect-ratio:1;filter:blur(26px)}
+.card .vis .aura{width:80%;aspect-ratio:1}
 .card .vis svg{position:relative;width:38%}
 .card .big{position:absolute;right:6%;bottom:2%;font-family:var(--serif);font-size:clamp(7rem,14vw,12rem);line-height:.8;opacity:.18}
 .c1{background:#E6E2FB}.c1 .aura{background:radial-gradient(circle,#fff 0 12%,var(--azul) 38%,var(--lav) 60%,transparent 72%)}
@@ -442,7 +462,7 @@ details .ans{padding:0 44px 22px 0;color:var(--ink-2);font-size:.97rem}
 
 /* ---------- final ---------- */
 .final{background:var(--off);overflow:clip;text-align:center}
-.final .aura{width:min(110vw,900px);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;background:radial-gradient(circle,#fff 0 10%,var(--lilas) 34%,var(--lav) 52%,rgba(232,188,209,.55) 64%,transparent 72%);filter:blur(40px);animation:breathe 10s ease-in-out infinite}
+.final .aura{width:min(110vw,900px);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;background:radial-gradient(closest-side,#fff 0 14%,var(--lilas) 46%,rgba(139,149,238,.75) 66%,rgba(232,188,209,.3) 84%,transparent 100%);animation:breathe 10s ease-in-out infinite}
 .final .wrap{position:relative}
 .final h2{font-size:clamp(2.6rem,6.4vw,6rem);max-width:12em;margin:0 auto .35em}
 .final p{max-width:32em;margin:0 auto 2em;color:var(--ink)}
@@ -497,7 +517,8 @@ footer.live .beam{animation-play-state:running}
 .wa-float:active{scale:.95}
 
 /* ---------- granulado ---------- */
-.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:90;opacity:.035;background-size:160px 160px;animation:grain 1s steps(1) infinite}
+.grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:90;opacity:.03;background-size:160px 160px;animation:grain 1s steps(1) infinite}
+@media (hover:none){ .grain{animation:none;inset:0;width:100%;height:100%} }
 @keyframes grain{0%{transform:translate(0,0)}12%{transform:translate(-3%,2%)}25%{transform:translate(2%,-4%)}37%{transform:translate(-4%,-1%)}50%{transform:translate(3%,3%)}62%{transform:translate(-1%,4%)}75%{transform:translate(4%,-2%)}87%{transform:translate(-2%,-3%)}}
 
 /* ---------- revelar ---------- */
@@ -591,13 +612,13 @@ footer.live .beam{animation-play-state:running}
 <section class="hero" id="topo">
   <div class="wrap">
     <div class="hero-txt">
-      <span class="eyebrow fade">Medicina Regenerativa e Capilar</span>
+      <span class="eyebrow fade">Medicina Regenerativa e Capilar · Rio e Niterói</span>
       <h1>
-        <span class="ln"><span>Mais energia,</span></span>
-        <span class="ln"><span>saúde e autoestima,</span></span>
-        <span class="ln"><span><em>por dentro e por fora.</em></span></span>
+        <span class="ln"><span>Medicina sob medida</span></span>
+        <span class="ln"><span>para quem escolheu</span></span>
+        <span class="ln"><span><em>investir em si.</em></span></span>
       </h1>
-      <p class="lead fade">Uma medicina que olha você por inteiro: sono, hormônios, intestino, cabelo e rotina. E que acompanha você ao longo da vida, sem pressa.</p>
+      <p class="lead fade">Consulta sem pressa, investigação completa, protocolo e suplementação manipulada pensados só para você. Mais energia, saúde e autoestima, por dentro e por fora.</p>
       <div class="btns fade">
         <a class="btn" data-wa="topo" href="#">Agendar minha consulta <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
         <a class="btn btn-ghost" href="#sobre">Conheça a doutora</a>
@@ -628,13 +649,13 @@ footer.live .beam{animation-play-state:running}
           <use href="#liqCore" id="liqRimCore"/>
           <g id="liqSat"></g>
         </g>
-        <image href="assets/img/dra-beatriz-lopes-medica-sorrindo-900.webp" x="86" y="86" width="428" height="428" preserveAspectRatio="xMidYMid slice" mask="url(#liqMask)"/>
+        <image href="assets/img/dra-beatriz-lopes-retrato-900.webp" x="86" y="86" width="428" height="428" preserveAspectRatio="xMidYMid slice" mask="url(#liqMask)"/>
         <g id="liqShine" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"></g>
       </svg>
       <div class="photo-circle">
-        <img src="assets/img/dra-beatriz-lopes-medica-sorrindo-900.webp" srcset="assets/img/dra-beatriz-lopes-medica-sorrindo-560.webp 560w, assets/img/dra-beatriz-lopes-medica-sorrindo-900.webp 900w" sizes="(max-width:760px) 72vw, 460px" width="900" height="900" alt="Dra. Beatriz Lopes, médica no Rio de Janeiro e em Niterói, sorrindo de olhos fechados" fetchpriority="high" id="heroImg">
+        <img src="assets/img/dra-beatriz-lopes-retrato-900.webp" width="900" height="900" alt="Dra. Beatriz Lopes, médica em Ipanema e Niterói, de blazer claro, com a mão no queixo e sorrindo" fetchpriority="high" id="heroImg">
       </div>
-      <div class="hero-note"><b>Sem pressa</b>consulta que investiga a causa</div>
+      <div class="hero-note"><b>Protocolo sob medida</b>suplementação manipulada para você</div>
       <div class="vaga"><svg viewBox="0 0 325 287" class="sym sym-static" aria-hidden="true"><g fill="url(#gSym)"><use href="#pB"/><use href="#pC"/><use href="#pA"/><use href="#pD"/></g></svg></div>
     </div>
   </div>
@@ -655,7 +676,7 @@ footer.live .beam{animation-play-state:running}
         <svg class="mini" viewBox="0 0 325 287" aria-hidden="true"><use href="#pB" fill="#3F393B"/><g fill="#3F393B" opacity=".18"><use href="#pC"/><use href="#pA"/><use href="#pD"/></g></svg>
         <span class="num">01</span>
         <h3>Energia e longevidade</h3>
-        <p>Cansaço que não passa, sono ruim, intestino desregulado, falta de disposição.</p>
+        <p>Cansaço que não passa, sono ruim, intestino desregulado. Investigação completa e protocolo individual.</p>
         <span class="go">Consulta integrativa →</span>
       </a>
       <a class="p-card reveal" data-c="c" href="#hormonal">
@@ -692,7 +713,7 @@ footer.live .beam{animation-play-state:running}
     <div class="sobre-photo reveal-photo">
       <div class="aura"></div>
       <div class="frame">
-        <img src="assets/img/dra-beatriz-lopes-sobre-900.webp" srcset="assets/img/dra-beatriz-lopes-sobre-560.webp 560w, assets/img/dra-beatriz-lopes-sobre-900.webp 900w" sizes="(max-width:860px) 88vw, 480px" width="900" height="1125" loading="lazy" alt="Dra. Beatriz Lopes sentada, de blazer claro, sorrindo">
+        <img src="assets/img/dra-beatriz-lopes-apresentacao-900.webp" srcset="assets/img/dra-beatriz-lopes-apresentacao-560.webp 560w, assets/img/dra-beatriz-lopes-apresentacao-900.webp 900w" sizes="(max-width:860px) 88vw, 480px" width="900" height="1125" loading="lazy" alt="Dra. Beatriz Lopes sorrindo, segurando uma mecha do cabelo cacheado">
       </div>
     </div>
     <div>
@@ -761,20 +782,20 @@ footer.live .beam{animation-play-state:running}
         <h2 class="reveal-blur" style="margin-top:.35em">Uma consulta que procura a <em>causa.</em></h2>
       </div>
       <div>
-        <p class="lead reveal">Para quem quer mais energia, saúde, longevidade e autoestima. Uma consulta individualizada que investiga as causas dos seus desequilíbrios, incluindo a saúde do couro cabeludo, e traça um caminho para resultados que duram.</p>
+        <p class="lead reveal">Para quem quer mais energia, saúde, longevidade e autoestima. Uma consulta individualizada que investiga as causas dos seus desequilíbrios, incluindo a saúde do couro cabeludo, e traça um protocolo individual, com suplementação manipulada quando indicada, para resultados que duram.</p>
       </div>
     </div>
     <div class="steps">
       <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pB" fill="#C0B7F6"/><g fill="#3F393B" opacity=".12"><use href="#pC"/><use href="#pA"/><use href="#pD"/></g></svg><span class="n">01</span><h3>Conversa sem pressa</h3><p>Sono, alimentação, intestino, estresse, rotina e histórico. Tudo entra na conversa.</p></article>
       <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pC" fill="#E8BCD1"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pA"/><use href="#pD"/></g></svg><span class="n">02</span><h3>Investigação</h3><p>Exame clínico e exames para identificar deficiências nutricionais e hormonais.</p></article>
-      <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pA" fill="#B1D8FE"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pC"/><use href="#pD"/></g></svg><span class="n">03</span><h3>Plano feito para você</h3><p>Um caminho personalizado, pensado para a sua rotina e os seus objetivos.</p></article>
-      <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pD" fill="#BBDAD3"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pC"/><use href="#pA"/></g></svg><span class="n">04</span><h3>Acompanhamento</h3><p>Retornos e ajustes ao longo do caminho. Você não fica sozinha depois da consulta.</p></article>
+      <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pA" fill="#B1D8FE"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pC"/><use href="#pD"/></g></svg><span class="n">03</span><h3>Protocolo sob medida</h3><p>Plano individual e, quando indicada, suplementação manipulada para as suas necessidades.</p></article>
+      <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pD" fill="#BBDAD3"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pC"/><use href="#pA"/></g></svg><span class="n">04</span><h3>Acompanhamento próximo</h3><p>Retornos e ajustes ao longo do caminho. Você não fica sozinha depois da consulta.</p></article>
     </div>
     <div class="consulta-cta reveal">
       <img src="assets/img/dra-beatriz-lopes-consulta-560.webp" width="560" height="700" loading="lazy" alt="Dra. Beatriz Lopes em pé, de vestido claro, no estúdio">
       <div>
-        <h3>A consulta é o primeiro passo de <em>todos</em> os tratamentos.</h3>
-        <p style="color:var(--ink-2)">Presencial em Ipanema e Niterói, ou online, com a mesma profundidade.</p>
+        <h3>Nada de fórmula pronta. <em>Cada protocolo</em> é feito para você.</h3>
+        <p style="color:var(--ink-2)">A consulta é o primeiro passo de todos os tratamentos. Presencial em Ipanema e Niterói, ou online, com a mesma profundidade.</p>
         <a class="btn" data-wa="consulta" href="#">Agendar minha consulta <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
       </div>
     </div>
@@ -794,13 +815,12 @@ footer.live .beam{animation-play-state:running}
       <a class="btn reveal" data-wa="capilar" href="#">Quero avaliar meu cabelo <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
     <div class="reveal">
-      <div class="lens-box" id="lensBox" role="img" aria-label="Ilustração: a lente da tricoscopia amplia o couro cabeludo e mostra a quantidade de fios por folículo e os fios finos">
-        <canvas class="base" id="hairBase"></canvas>
-        <div class="lens" id="lens"><canvas id="hairLens"></canvas></div>
-        <span class="lens-cap">Tricoscopia · 30×</span>
-        <span class="lens-tip" id="lensTip">Passe a lente sobre o couro cabeludo</span>
+      <div class="scope" id="scope">
+        <img src="assets/img/dra-beatriz-lopes-tricoscopia-1000.webp" srcset="assets/img/dra-beatriz-lopes-tricoscopia-600.webp 600w, assets/img/dra-beatriz-lopes-tricoscopia-1000.webp 1000w" sizes="(max-width:860px) 92vw, 560px" width="1000" height="1250" loading="lazy" alt="Dra. Beatriz Lopes com o tricoscópio na mão, avaliando o couro cabeludo de uma paciente" id="scopeImg">
+        <div class="scope-lens" id="scopeLens" aria-hidden="true"></div>
+        <span class="lens-cap">Avaliação tricoscópica</span>
+        <span class="lens-tip" id="lensTip">Passe o cursor sobre a foto</span>
       </div>
-      <p class="note" style="margin-top:12px">Ilustração. Na avaliação, a doutora observa os fios por folículo, os fios afinados e a saúde do couro cabeludo.</p>
     </div>
   </div>
 </section>
@@ -849,14 +869,16 @@ footer.live .beam{animation-play-state:running}
 </section>
 
 <!-- RESPIRE -->
-<section class="respire sec" id="respire">
+<section class="respire" id="respire">
+  <picture class="bg">
+    <img src="assets/img/dra-beatriz-lopes-rio-alto-1100.webp" srcset="assets/img/dra-beatriz-lopes-rio-alto-800.webp 800w, assets/img/dra-beatriz-lopes-rio-alto-1100.webp 1100w" sizes="(max-width:760px) 100vw, 50vw" width="1100" height="1466" loading="lazy" alt="Dra. Beatriz Lopes na praia, sorrindo, com o Pão de Açúcar ao fundo" id="rioImg">
+  </picture>
+  <div class="veil" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="orb-wrap" aria-hidden="true">
-      <div class="orb"></div>
-      <div class="word"><span class="w-in">inspire</span><span class="w-out">expire</span></div>
-    </div>
+    <span class="eyebrow reveal">Saúde é estilo de vida</span>
     <h2 class="reveal-blur">Saúde é ter <em>tempo</em> para você.</h2>
-    <p class="reveal">Quando o corpo funciona bem, você trabalha, estuda e descansa melhor. E sobra tempo para o que importa. Respire com a bolinha por alguns segundos: é assim que a gente começa.</p>
+    <p class="reveal">Quando o corpo funciona bem, você trabalha, treina, descansa e aproveita melhor. Saúde é energia para viver a vida que você construiu.</p>
+    <div class="breath reveal" aria-hidden="true"><span class="ring"></span><span class="word"><span class="w-in">inspire</span><span class="w-out">expire</span></span></div>
   </div>
 </section>
 
@@ -1180,7 +1202,7 @@ else document.addEventListener('visibilitychange',function v(){ if(document.visi
   for(let i=0;i<NL;i++) lumps.push({c:mk(core,62),a:i/NL*Math.PI*2,sp:(i%2?.11:-.08),ph:i*1.7,r0:54+((i*37)%22),d0:128});
   const pull=mk(core,0); // a borda puxada pelo mouse
   // gotas que se soltam e voltam (só na borda colorida)
-  const sats=[]; const NS_=small?4:6;
+  const sats=[]; const NS_=small?3:4;
   for(let i=0;i<NS_;i++) sats.push({c:mk(sat,0),a:i/NS_*Math.PI*2+.4,sp:(i%2?.05:-.07),r0:(small?16:18)+((i*13)%18),per:5.5+(i%3)*1.6,ph:i*1.9});
   const cur=mk(sat,0); // gota do cursor
   let mx=0,my=0,inside=false, cx=300,cy=300, cr=0;
@@ -1215,7 +1237,7 @@ else document.addEventListener('visibilitychange',function v(){ if(document.visi
         g.c.setAttribute('r',(g.r0*(.55+.45*out)*k).toFixed(1));
       });
       // mouse: a borda se estica até ele, e uma gota acompanha o cursor
-      const tx=inside?mx:300, ty=inside?my:300, tr=inside?30:0;
+      const tx=inside?mx:300, ty=inside?my:300, tr=inside?22:0;
       cx+=(tx-cx)*.14; cy+=(ty-cy)*.14; cr+=(tr-cr)*.12;
       cur.setAttribute('cx',cx.toFixed(1)); cur.setAttribute('cy',cy.toFixed(1)); cur.setAttribute('r',cr.toFixed(1));
       const dx=cx-300, dy=cy-300, dist=Math.hypot(dx,dy)||1, reach=Math.min(dist,150);
@@ -1291,81 +1313,37 @@ new IntersectionObserver(es=>document.getElementById('respire').classList.toggle
   if(!reduce) efeitos.push(f);
 })();
 
-/* ---------- lente da tricoscopia ---------- */
+/* ---------- lente da tricoscopia sobre a foto real ---------- */
 (function(){
-  const box=document.getElementById('lensBox'), base=document.getElementById('hairBase'), lensEl=document.getElementById('lens'), lc=document.getElementById('hairLens'), tip=document.getElementById('lensTip');
-  // campo de fios (coordenadas 0..1000 x 0..800), determinístico
-  let seed=7; const R=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
-  const fol=[]; const cols=21, rows=17;
-  for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){
-    const x=(i+.5+(R()-.5)*.8)*1000/cols, y=(j+.5+(R()-.5)*.8)*800/rows;
-    // região central com mais fios finos (simula afinamento)
-    const thin=Math.hypot((x-560)/380,(y-380)/300)<1 && R()<.55;
-    const n=thin?1:(R()<.45?2:(R()<.6?3:1));
-    const hairs=[];
-    for(let k=0;k<n;k++){
-      const ang=-1.2+(R()-.5)*.9+Math.sin(x/160)*.25, len=(thin?14+R()*16:28+R()*34), w=thin?.55+R()*.35:1.3+R()*1.1;
-      hairs.push({ang,len,w,bend:(R()-.5)*.6,dx:(k-(n-1)/2)*2.2});
-    }
-    fol.push({x,y,hairs,thin});
-  }
-  const draw=(ctx,W,H,zoom,cx,cy,detail)=>{
-    const s=W/1000*zoom; ctx.setTransform(1,0,0,1,0,0);
-    const g=ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,'#efe1ea'); g.addColorStop(1,'#e2d6ee');
-    ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
-    ctx.setTransform(s,0,0,s, W/2-cx*s, H/2-cy*s);
-    if(detail){ // textura da pele e aberturas
-      ctx.fillStyle='rgba(180,150,175,.18)';
-      for(let i=0;i<fol.length;i++){const f=fol[i];ctx.beginPath();ctx.arc(f.x+9,f.y+7,3.2,0,7);ctx.fill()}
-    }
-    fol.forEach(f=>{
-      if(detail){ctx.fillStyle='rgba(120,90,110,.45)';ctx.beginPath();ctx.ellipse(f.x,f.y,f.hairs.length*1.8+1.6,2.6,-.3,0,7);ctx.fill()}
-      f.hairs.forEach(h=>{
-        const x0=f.x+h.dx,y0=f.y, x1=x0+Math.cos(h.ang)*h.len, y1=y0+Math.sin(h.ang)*h.len;
-        const mx=(x0+x1)/2+Math.sin(h.ang)*h.len*h.bend*.4, my=(y0+y1)/2-Math.cos(h.ang)*h.len*h.bend*.4;
-        ctx.strokeStyle= detail&&f.thin ? '#6c74d9' : (h.w>1.9?'#3a2a2c':'#5a4245');
-        ctx.lineWidth=h.w; ctx.lineCap='round';
-        ctx.beginPath();ctx.moveTo(x0,y0);ctx.quadraticCurveTo(mx,my,x1,y1);ctx.stroke();
-      });
-    });
-    ctx.setTransform(1,0,0,1,0,0);
-  };
-  let W=0,H=0,L=180,dpr=Math.min(2,devicePixelRatio||1);
-  const bctx=base.getContext('2d'), lctx=lc.getContext('2d');
-  const size=()=>{
-    const r=box.getBoundingClientRect(); if(Math.round(r.width)===W) return; W=Math.round(r.width); H=Math.round(r.height);
-    base.width=W*dpr; base.height=H*dpr; draw(bctx,base.width,base.height,1,500,400,false);
-    L=lensEl.getBoundingClientRect().width; lc.width=lc.height=Math.round(L*dpr);
-    render();
-  };
-  let px=.35,py=.4, tx=.35,ty=.4, user=false, visible=false, tAuto=0;
-  const render=()=>{
-    if(!W) return;
-    lensEl.style.transform=`translate3d(${px*W-L/2}px,${py*H-L/2}px,0)`;
-    draw(lctx,lc.width,lc.height,3.2,px*1000,py*800,true);
-  };
-  const set=(cx,cy)=>{const r=box.getBoundingClientRect();tx=clamp((cx-r.left)/r.width,.05,.95);ty=clamp((cy-r.top)/r.height,.06,.94);if(!user){user=true;tip.style.opacity=0}};
-  box.addEventListener('pointermove',e=>{ if(e.pointerType==='mouse'||e.buttons) set(e.clientX,e.clientY) });
-  box.addEventListener('pointerdown',e=>set(e.clientX,e.clientY));
-  new IntersectionObserver(es=>visible=es[0].isIntersecting).observe(box);
+  const box=document.getElementById('scope'), img=document.getElementById('scopeImg'), lens=document.getElementById('scopeLens'), tip=document.getElementById('lensTip');
+  const Z=2.6; let W=0,H=0,L=170, px=.2,py=.82, tx=.2,ty=.82, user=false, visible=false, t=0, src='';
+  const size=()=>{const r=box.getBoundingClientRect(); W=r.width; H=r.height; L=lens.offsetWidth; lens.style.backgroundSize=`${W*Z}px ${H*Z}px`; draw()};
+  const draw=()=>{ if(!W) return; const x=px*W, y=py*H;
+    lens.style.transform=`translate3d(${x-L/2}px,${y-L/2}px,0)`;
+    lens.style.backgroundPosition=`${-(x*Z-L/2)}px ${-(y*Z-L/2)}px`; };
+  const load=()=>{ if(src) return; src=img.currentSrc||img.src; lens.style.backgroundImage=`url("${src}")`; lens.classList.add('on'); size(); };
+  const set=(cx,cy)=>{const r=box.getBoundingClientRect(); tx=clamp((cx-r.left)/r.width,.06,.94); ty=clamp((cy-r.top)/r.height,.05,.95); if(!user){user=true;tip.style.opacity=0}};
+  if(fine){ box.addEventListener('pointermove',e=>set(e.clientX,e.clientY)); box.addEventListener('pointerleave',()=>{user=false}); }
+  else { tip.textContent='Toque na foto para mover a lente'; box.addEventListener('click',e=>set(e.clientX,e.clientY)); }
+  new IntersectionObserver(es=>{visible=es[0].isIntersecting; if(visible){ if(img.complete) load(); else img.addEventListener('load',load,{once:true}); }},{rootMargin:'200px'}).observe(box);
   new ResizeObserver(size).observe(box);
-  const loop=()=>{
-    if(visible){
-      if(!user&&!reduce){tAuto+=.008;tx=.5+Math.sin(tAuto*1.3)*.28;ty=.5+Math.sin(tAuto*2.1)*.22}
-      const nx=px+(tx-px)*.16, ny=py+(ty-py)*.16;
-      if(Math.abs(nx-px)>.0004||Math.abs(ny-py)>.0004){px=nx;py=ny;render()}
-    }
-    requestAnimationFrame(loop);
-  };
-  if(!fine) tip.textContent='Toque e arraste a lente';
+  const loop=()=>{ if(visible&&src){
+      if(!user&&!reduce){ t+=.006; tx=.2+Math.sin(t*1.3)*.14; ty=.83+Math.sin(t*2.1)*.08; }
+      const nx=px+(tx-px)*.12, ny=py+(ty-py)*.12;
+      if(Math.abs(nx-px)>.0003||Math.abs(ny-py)>.0003){px=nx;py=ny;draw()} }
+    requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 })();
 
+/* ---------- foto da praia com leve parallax ---------- */
+(function(){ const sec=document.getElementById('respire'), im=document.getElementById('rioImg');
+  const f=()=>{const r=sec.getBoundingClientRect(); if(r.bottom<0||r.top>innerHeight) return; const p=clamp((innerHeight-r.top)/(innerHeight+r.height)); im.style.transform=`translate3d(0,${(-p*5).toFixed(2)}%,0)`};
+  if(!reduce){ efeitos.push(f); f(); } })();
 
 /* ---------- bordas líquidas entre seções ---------- */
 (function(){
   const NS='http://www.w3.org/2000/svg';
-  const pares=[['sobre','frase'],['frase','checklist'],['checklist','consulta'],['hormonal','corpo'],['corpo','respire'],['respire','procedimentos'],['procedimentos','online'],['online','diferenciais'],['depoimentos','onde'],['onde','duvidas'],['agendar','rodape']];
+  const pares=[['sobre','frase'],['frase','checklist'],['checklist','consulta'],['hormonal','corpo'],['respire','procedimentos'],['procedimentos','online'],['online','diferenciais'],['depoimentos','onde'],['onde','duvidas'],['agendar','rodape']];
   const H=120, small=innerWidth<760;
   const drips=pares.map(([a,b])=>{
     const prev=document.getElementById(a), next=document.getElementById(b); if(!prev||!next) return null;
@@ -1382,12 +1360,12 @@ new IntersectionObserver(es=>document.getElementById('respire').classList.toggle
     o.drops.forEach(x=>x.c.remove()); o.drops=[];
     let seed=W*7+3; const R=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
     // borda ondulada (gotas grandes meio afundadas) + poucas gotas que sobem com pescoço
-    const nl=Math.round(W/(small?90:130));
+    const nl=Math.round(W/(small?110:170));
     for(let i=0;i<nl;i++){ const c=document.createElementNS(NS,'circle'); o.g.appendChild(c);
-      o.drops.push({c,x:(i+.5+(R()-.5)*.5)*W/nl,r:(small?20:30)+R()*14,lift:4+R()*10,ph:R()*6,kind:'lump'}); }
-    const nd=Math.max(2,Math.round(W/(small?160:240)));
+      o.drops.push({c,x:(i+.5+(R()-.5)*.4)*W/nl,r:(small?34:52)+R()*18,lift:3+R()*6,ph:R()*6,kind:'lump'}); }
+    const nd=Math.max(1,Math.round(W/(small?300:480)));
     for(let i=0;i<nd;i++){ const c=document.createElementNS(NS,'circle'), n=document.createElementNS(NS,'circle'); o.g.appendChild(n); o.g.appendChild(c);
-      o.drops.push({c,n,x:(i+.5+(R()-.5)*.7)*W/nd,r:(small?11:15)+R()*8,lift:(small?22:30)+R()*18,del:R()*.3,ph:R()*6,kind:'drop'}); }
+      o.drops.push({c,n,x:(i+.5+(R()-.5)*.7)*W/nd,r:(small?11:15)+R()*8,lift:(small?16:22)+R()*10,del:R()*.3,ph:R()*6,kind:'drop'}); }
   };
   let t=0;
   const f=()=>{
