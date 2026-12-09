@@ -171,7 +171,6 @@ section{position:relative}
 .hero-art .vaga .sym-static g{fill:#fff}
 .hero-art .vaga .sym-static{filter:drop-shadow(0 8px 18px rgba(95,104,214,.45))}
 .js .hero-art .vaga .sym-static{opacity:0}
-.hero-art .vaga .sym-static{transition:opacity .5s var(--ease-out)}
 .js.landed .hero-art .vaga .sym-static{opacity:1;animation:symfloat 6s ease-in-out infinite}
 @keyframes symfloat{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -6px;rotate:-4deg}}
 .poster .vaga svg{width:100%;height:auto}
@@ -269,7 +268,7 @@ section{position:relative}
 .step p{font-size:.93rem;color:var(--ink-2);margin:0}
 .step svg.pc{position:absolute;top:24px;right:22px;width:34px}
 .consulta-cta{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,6vw,70px);background:var(--white);border-radius:var(--r);padding:clamp(18px,2.4vw,26px)}
-.consulta-cta img{width:clamp(140px,18vw,230px);aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.consulta-cta img{width:clamp(180px,22vw,280px);aspect-ratio:1/1;object-fit:cover;object-position:30% 30%;border-radius:18px}
 .consulta-cta h3{font-size:clamp(1.8rem,2.6vw,2.6rem);margin-bottom:.4em}
 .consulta .vaga{width:clamp(80px,9vw,130px);aspect-ratio:325/287;justify-self:end}
 @media (max-width:980px){ .steps{grid-template-columns:1fr 1fr} }
@@ -282,15 +281,23 @@ section{position:relative}
 .capilar h2{font-size:clamp(2.3rem,4.4vw,4rem);margin:.35em 0 .45em}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
 .tags span{font-size:.8rem;padding:.4em .85em;border-radius:99px;background:var(--off);border:1px solid rgba(63,57,59,.12)}
-.scope{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#e8e6ea;box-shadow:0 40px 80px -45px rgba(63,57,59,.6);cursor:none;touch-action:pan-y}
-.scope img{width:100%;height:100%;object-fit:cover}
-.scope-lens{position:absolute;left:0;top:0;width:170px;height:170px;border-radius:50%;pointer-events:none;background-repeat:no-repeat;box-shadow:0 0 0 3px rgba(250,249,246,.95),0 0 0 4px rgba(95,104,214,.45),0 24px 50px -12px rgba(30,20,40,.6);will-change:transform;opacity:0;transition:opacity .5s var(--ease-out)}
-.scope-lens.on{opacity:1}
-.scope-lens::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.4),transparent 42%)}
+.cap-photo{border-radius:220px 220px var(--r) var(--r);overflow:hidden;max-width:460px;width:100%;justify-self:center}
+.cap-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.lens-row{margin-top:clamp(50px,7vw,90px);display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(24px,4vw,60px);align-items:center}
+.lens-head h3{font-size:clamp(1.9rem,3vw,2.8rem);margin:.35em 0 .4em}
+.lens-head p{color:var(--ink-2)}
+.only-touch{display:none}
+@media (hover:none){ .only-touch{display:inline} .only-mouse{display:none} }
+.lens-box{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/10;background:#e9dde6;cursor:none;touch-action:none;box-shadow:0 30px 70px -40px rgba(63,57,59,.6);-webkit-user-select:none;user-select:none}
+.lens-box canvas{position:absolute;inset:0;width:100%;height:100%}
+.lens-box .base{filter:blur(2px) saturate(.75)}
+.lens{position:absolute;left:0;top:0;width:180px;height:180px;border-radius:50%;pointer-events:none;box-shadow:0 0 0 3px rgba(250,249,246,.95),0 0 0 4px rgba(95,104,214,.5),0 20px 40px -10px rgba(63,57,59,.55);overflow:hidden;will-change:transform}
+.lens canvas{width:100%;height:100%}
+.lens::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.35),transparent 45%)}
 .lens-tip{position:absolute;left:16px;bottom:14px;background:rgba(250,249,246,.9);border-radius:99px;padding:.45em .9em;font-size:.8rem;font-weight:500;pointer-events:none;transition:opacity .4s}
 .lens-cap{position:absolute;right:14px;top:14px;background:rgba(63,57,59,.78);color:var(--off);border-radius:99px;padding:.35em .85em;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;pointer-events:none;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .capilar .vaga{width:clamp(70px,8vw,110px);aspect-ratio:325/287}
-@media (max-width:860px){ .capilar .grid{grid-template-columns:1fr} .scope{cursor:auto;max-width:520px} .scope-lens{width:124px;height:124px} }
+@media (max-width:860px){ .capilar .grid{grid-template-columns:1fr} .cap-photo{max-width:380px;width:86%} .lens-row{grid-template-columns:1fr} .lens-box{aspect-ratio:4/3;cursor:auto} .lens{width:130px;height:130px} }
 
 /* ---------- hormonal ---------- */
 .hormonal{background:var(--off);overflow:clip}
@@ -317,8 +324,12 @@ section{position:relative}
 .corpo .ph .vaga{position:absolute;left:-9%;bottom:8%;width:28%;aspect-ratio:325/287}
 .pill-list{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
 .pill-list span{background:rgba(250,249,246,.6);border-radius:99px;padding:.45em .95em;font-size:.86rem}
-.nutri{display:flex;gap:14px;align-items:center;background:rgba(250,249,246,.6);border-radius:18px;padding:14px 16px;margin-bottom:26px;font-size:.92rem}
-.nutri b{font-family:var(--serif);font-weight:400;font-size:1.25rem}
+.nutri{position:relative;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;background:var(--ink);color:var(--off);border-radius:24px;padding:28px 24px 24px;margin:6px 0 28px;box-shadow:0 30px 60px -35px rgba(63,57,59,.7)}
+.nutri .badge{position:absolute;top:-12px;left:22px;background:var(--lilas);color:var(--ink);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-radius:99px;padding:.4em .9em}
+.nutri-ic{width:48px;height:48px;border-radius:50%;background:rgba(215,237,202,.16);display:grid;place-items:center;color:var(--verde)}
+.nutri-ic svg{width:26px;height:26px}
+.nutri b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.2vw,1.9rem);line-height:1.1;margin-bottom:.35em}
+.nutri p{margin:0;font-size:.95rem;color:rgba(239,238,234,.82)}
 @media (max-width:860px){ .corpo .grid{grid-template-columns:1fr} .corpo .ph{order:-1;max-width:400px;width:86%;justify-self:end} .corpo .ph .vaga{left:-16%} }
 
 /* ---------- respire (vibes) ---------- */
@@ -431,16 +442,17 @@ section{position:relative}
 .onde{background:var(--lilas)}
 .o-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .ocard{background:var(--white);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;min-height:300px}
-.ocard .k{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--oliva)}
+.ocard .k{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--oliva)}
 .ocard h3{font-size:2.3rem;margin:.3em 0 .3em}
-.ocard p{font-size:.95rem;color:var(--ink-2)}
-.ocard .when{display:inline-flex;gap:8px;align-items:center;font-size:.88rem;font-weight:600;margin-bottom:18px}
+.ocard p{font-size:1.04rem;line-height:1.55;color:var(--ink);font-weight:500}
+.ocard .when{display:inline-flex;gap:8px;align-items:center;font-size:.95rem;font-weight:700;margin-bottom:16px;background:var(--off);border-radius:99px;padding:.4em .9em;align-self:flex-start}
 .ocard .when::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lav)}
 .ocard .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
-.ocard .links a{font-size:.85rem;font-weight:600;text-decoration:none;border:1px solid rgba(63,57,59,.25);border-radius:99px;padding:.55em 1em;min-height:44px;display:inline-flex;align-items:center}
+.ocard .links a{font-size:.9rem;font-weight:700;text-decoration:none;border:1px solid rgba(63,57,59,.25);border-radius:99px;padding:.55em 1em;min-height:44px;display:inline-flex;align-items:center}
 .ocard .links a:hover{background:var(--off)}
 .ocard.online{background:var(--ink);color:var(--off)}
-.ocard.online p{color:rgba(239,238,234,.75)}
+.ocard.online p{color:rgba(239,238,234,.92)}
+.ocard.online .when{background:rgba(255,255,255,.1)}
 .ocard.online .k{color:var(--lilas)}
 .ocard.online .links a{border-color:rgba(239,238,234,.3)}
 .ocard.online .links a:hover{background:rgba(255,255,255,.08)}
@@ -527,6 +539,11 @@ footer.live .beam{animation-play-state:running}
 .js .reveal-blur{opacity:0;filter:blur(10px);translate:0 18px;transition:opacity .9s var(--ease-out),filter .9s var(--ease-out),translate .9s var(--ease-out)}
 .js .reveal-blur.is-in{opacity:1;filter:blur(0);translate:0 0}
 
+@media (max-width:760px),(hover:none){
+  .js .reveal,.js .reveal-blur{filter:none;translate:0 14px;transition:opacity .55s var(--ease-out),translate .55s var(--ease-out)}
+  .js .reveal.is-in,.js .reveal-blur.is-in{translate:0 0}
+  .final .aura,.hero-art .aura,.poster .aura{animation:none}
+}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .js .reveal,.js .reveal-blur{opacity:1;translate:none;filter:none}
@@ -573,6 +590,9 @@ footer.live .beam{animation-play-state:running}
       <use href="#pD" class="pz" data-p="D"/>
     </g>
     <g id="introClean" fill="url(#gSym)" opacity="0">
+      <use href="#pB"/><use href="#pC"/><use href="#pA"/><use href="#pD"/>
+    </g>
+    <g id="introWhite" fill="#fff" opacity="0">
       <use href="#pB"/><use href="#pC"/><use href="#pA"/><use href="#pD"/>
     </g>
   </svg>
@@ -700,7 +720,7 @@ footer.live .beam{animation-play-state:running}
         <svg class="mini" viewBox="0 0 325 287" aria-hidden="true"><use href="#pD" fill="#3F393B"/><g fill="#3F393B" opacity=".18"><use href="#pB"/><use href="#pC"/><use href="#pA"/></g></svg>
         <span class="num">04</span>
         <h3>Corpo e composição</h3>
-        <p>Emagrecer com saúde, ganhar massa muscular e melhorar a performance.</p>
+        <p>Emagrecer com saúde, ganhar massa muscular e melhorar a performance. Com apoio de nutricionista.</p>
         <span class="go">Composição corporal →</span>
       </a>
     </div>
@@ -792,7 +812,7 @@ footer.live .beam{animation-play-state:running}
       <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pD" fill="#BBDAD3"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pC"/><use href="#pA"/></g></svg><span class="n">04</span><h3>Acompanhamento próximo</h3><p>Retornos e ajustes ao longo do caminho. Você não fica sozinha depois da consulta.</p></article>
     </div>
     <div class="consulta-cta reveal">
-      <img src="assets/img/dra-beatriz-lopes-consulta-560.webp" width="560" height="700" loading="lazy" alt="Dra. Beatriz Lopes em pé, de vestido claro, no estúdio">
+      <img src="assets/img/dra-beatriz-lopes-tricoscopio-560.webp" srcset="assets/img/dra-beatriz-lopes-tricoscopio-560.webp 560w, assets/img/dra-beatriz-lopes-tricoscopio-900.webp 900w" sizes="(max-width:760px) 90vw, 260px" width="560" height="544" loading="lazy" alt="Dra. Beatriz Lopes segurando o tricoscópio, aparelho usado na avaliação do couro cabeludo">
       <div>
         <h3>Nada de fórmula pronta. <em>Cada protocolo</em> é feito para você.</h3>
         <p style="color:var(--ink-2)">A consulta é o primeiro passo de todos os tratamentos. Presencial em Ipanema e Niterói, ou online, com a mesma profundidade.</p>
@@ -814,13 +834,21 @@ footer.live .beam{animation-play-state:running}
       <div class="tags reveal"><span>Queda de cabelo</span><span>Alopecia</span><span>Calvície feminina</span><span>Calvície masculina</span><span>Afinamento dos fios</span><span>Couro cabeludo sensível</span></div>
       <a class="btn reveal" data-wa="capilar" href="#">Quero avaliar meu cabelo <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
-    <div class="reveal">
-      <div class="scope" id="scope">
-        <img src="assets/img/dra-beatriz-lopes-tricoscopia-1000.webp" srcset="assets/img/dra-beatriz-lopes-tricoscopia-600.webp 600w, assets/img/dra-beatriz-lopes-tricoscopia-1000.webp 1000w" sizes="(max-width:860px) 92vw, 560px" width="1000" height="1250" loading="lazy" alt="Dra. Beatriz Lopes com o tricoscópio na mão, avaliando o couro cabeludo de uma paciente" id="scopeImg">
-        <div class="scope-lens" id="scopeLens" aria-hidden="true"></div>
-        <span class="lens-cap">Avaliação tricoscópica</span>
-        <span class="lens-tip" id="lensTip">Passe o cursor sobre a foto</span>
-      </div>
+    <div class="cap-photo reveal">
+      <img src="assets/img/dra-beatriz-lopes-consulta-900.webp" srcset="assets/img/dra-beatriz-lopes-consulta-560.webp 560w, assets/img/dra-beatriz-lopes-consulta-900.webp 900w" sizes="(max-width:860px) 90vw, 520px" width="900" height="1125" loading="lazy" alt="Dra. Beatriz Lopes em pé, de vestido claro, sorrindo">
+    </div>
+  </div>
+  <div class="wrap lens-row">
+    <div class="lens-head reveal">
+      <span class="eyebrow">Na avaliação</span>
+      <h3>O que a tricoscopia <em>mostra</em></h3>
+      <p>Fios por folículo, fios afinando e a saúde do couro cabeludo. <span class="only-touch">Arraste a lente com o dedo.</span><span class="only-mouse">Passe o mouse para mover a lente.</span></p>
+    </div>
+    <div class="lens-box reveal" id="lensBox" role="img" aria-label="Ilustração: a lente da tricoscopia amplia o couro cabeludo e mostra os fios por folículo e os fios afinados">
+      <canvas class="base" id="hairBase"></canvas>
+      <div class="lens" id="lens"><canvas id="hairLens"></canvas></div>
+      <span class="lens-cap">Ilustração · tricoscopia</span>
+      <span class="lens-tip" id="lensTip">Arraste a lente</span>
     </div>
   </div>
 </section>
@@ -859,7 +887,11 @@ footer.live .beam{animation-play-state:running}
       <h2 class="reveal-blur">Menos gordura, mais músculo, <em>mais saúde.</em></h2>
       <p class="reveal">Um acompanhamento para quem quer emagrecer com saúde ou ganhar massa muscular e melhorar a performance. Metabolismo, hormônios, rotina e objetivos entram no plano, que vai além do número na balança.</p>
       <div class="pill-list reveal"><span>Emagrecimento com saúde</span><span>Ganho de massa muscular</span><span>Performance</span><span>Metabolismo</span></div>
-      <div class="nutri reveal"><svg viewBox="0 0 325 287" width="40" aria-hidden="true"><use href="#pD" fill="#636049"/><g fill="#636049" opacity=".2"><use href="#pB"/><use href="#pC"/><use href="#pA"/></g></svg><div><b>Com apoio de nutricionista</b><br>A alimentação se ajusta ao seu tratamento, etapa por etapa.</div></div>
+      <div class="nutri reveal">
+        <span class="badge">Diferencial</span>
+        <div class="nutri-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5-2-7-5.5-7-10 4 0 6 1.5 7 4 1-2.5 3-4 7-4 0 4.5-2.5 8-7 10z"/><path d="M12 15V6M12 6c0-1.7 1.3-3 3-3"/></svg></div>
+        <div><b>Você conta com o apoio de uma nutricionista</b><p>A alimentação é ajustada ao seu tratamento, para que cada etapa traga resultados consistentes e duradouros.</p></div>
+      </div>
       <a class="btn reveal" data-wa="corpo" href="#">Quero começar meu acompanhamento <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
     <div class="ph reveal">
@@ -1112,8 +1144,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 
 /* ---------- revelar ---------- */
 const io=new IntersectionObserver(es=>{
-  es.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.transitionDelay=`${i*70}ms`;e.target.classList.add('is-in');io.unobserve(e.target)});
-},{rootMargin:'0px 0px -10% 0px'});
+  es.filter(e=>e.isIntersecting).forEach((e,i)=>{e.target.style.transitionDelay=`${Math.min(i*60,240)}ms`;e.target.classList.add('is-in');io.unobserve(e.target)});
+},{rootMargin:'0px 0px -4% 0px'});
 document.querySelectorAll('.reveal,.reveal-blur,.reveal-photo,.d').forEach(el=>io.observe(el));
 document.querySelectorAll('.reveal-photo').forEach(el=>el.classList.add('sobre-photo'));
 
@@ -1145,18 +1177,18 @@ let seen=false; try{seen=sessionStorage.getItem('bl-intro')==='1'}catch(e){}
 const travelerReady={v:false};
 function finishIntro(){ intro.classList.add('done'); travelerReady.v=true; document.documentElement.classList.add('landed'); requestAnimationFrame(tick); }
 function runIntro(){
-  if(reduce||seen){ intro.classList.add('done'); imgReady.then(()=>{startPage();travelerReady.v=true;document.documentElement.classList.add('landed');requestAnimationFrame(tick)}); return; }
+  if(reduce||seen){ intro.classList.add('done'); imgReady.then(()=>{document.documentElement.classList.add('born');startPage();travelerReady.v=true;document.documentElement.classList.add('landed');requestAnimationFrame(tick)}); return; }
   try{sessionStorage.setItem('bl-intro','1')}catch(e){}
   const seed=document.getElementById('seed');
   const pz=[...intro.querySelectorAll('#introGoo .pz')];
-  const clean=document.getElementById('introClean'), goo=document.getElementById('introGoo');
+  const clean=document.getElementById('introClean'), goo=document.getElementById('introGoo'), white=document.getElementById('introWhite'); let base=null, target=null;
   let skipped=false;
   const skip=()=>{ if(skipped) return; skipped=true; intro.classList.add('out'); intro.style.transition='opacity .35s'; intro.style.opacity='0'; startPage(); setTimeout(finishIntro,380); };
   ['wheel','touchstart','keydown','pointerdown'].forEach(ev=>addEventListener(ev,skip,{once:true,passive:true}));
   // estado inicial: peças encolhidas no centro
   pz.forEach(p=>{const c=PC[p.dataset.p];p.style.transform=`translate(${CEN.x-c.x}px,${CEN.y-c.y}px) scale(.15)`;});
   const t0=performance.now();
-  const D1=380, D2=1000, D3=1250, D4=1800;
+  const D1=380, D2=1000, D3=1250, D4=1950;
   const frame=now=>{
     if(skipped) return;
     const t=now-t0;
@@ -1167,23 +1199,25 @@ function runIntro(){
     pz.forEach((p,i)=>{const c=PC[p.dataset.p];const bb=clamp(b*1.08-i*.02);
       p.style.transform=`translate(${(CEN.x-c.x)*(1-bb)}px,${(CEN.y-c.y)*(1-bb)}px) scale(${lerp(.15,1,bb)}) rotate(${(1-bb)*90}deg)`;});
     // 3) troca para o símbolo nítido
-    const c3=clamp((t-D2)/(D3-D2)); clean.setAttribute('opacity',c3); goo.setAttribute('opacity',1-c3);
+    if(t<=D3){ const c3=clamp((t-D2)/(D3-D2)); clean.setAttribute('opacity',c3); goo.setAttribute('opacity',1-c3); } else goo.setAttribute('opacity',0);
     // 4) voa até a vaga do topo
     if(t>D3){
       if(!intro.classList.contains('out')){intro.classList.add('out');startPage();}
-      const v=document.querySelector('.hero-art .vaga').getBoundingClientRect();
-      const s=document.getElementById('introSvg'); const r=s.getBoundingClientRect();
+      const s=document.getElementById('introSvg');
+      if(!base){ s.style.transform='none'; base=s.getBoundingClientRect(); target=document.querySelector('.hero-art .vaga').getBoundingClientRect(); }
+      const r=base, v=target;
       // a caixa do svg tem margem (viewBox -40..365); a área do símbolo é 325/405 da largura
       const k=(t-D3)/(D4-D3), e=easeIO(clamp(k));
       const symW=r.width*325/405, symX=r.left+r.width*40/405, symY=r.top+r.height*40/367;
       const sc=lerp(1,v.width/symW,e);
       s.style.transformOrigin=`${40/405*100}% ${40/367*100}%`;
-      s.style.transform=`translate(${(v.left-symX)*e}px,${(v.top-symY)*e}px) scale(${sc})`;
+      s.style.transform=`translate3d(${(v.left-symX)*e}px,${(v.top-symY)*e}px,0) scale(${sc})`;
+      white.setAttribute('opacity',clamp((e-.35)/.5).toFixed(3)); clean.setAttribute('opacity',(1-clamp((e-.35)/.5)).toFixed(3));
       if(k>=1){ finishIntro(); return; }
     }
     requestAnimationFrame(frame);
   };
-  imgReady.then(()=>requestAnimationFrame(frame));
+  imgReady.then(()=>{document.documentElement.classList.add('born');requestAnimationFrame(frame)});
   setTimeout(()=>{ if(!intro.classList.contains('done')) skip(); },4500);
 }
 if(document.visibilityState==='visible') runIntro();
@@ -1215,7 +1249,7 @@ else document.addEventListener('visibilitychange',function v(){ if(document.visi
   const bornStart={v:0};
   const step=now=>{
     const dt=Math.min(.05,(now-last)/1000); last=now;
-    const ready=document.documentElement.classList.contains('ready');
+    const ready=document.documentElement.classList.contains('born');
     if(ready&&!bornStart.v) bornStart.v=now;
     if(visible&&bornStart.v){
       t+=reduce?0:dt;
@@ -1313,24 +1347,54 @@ new IntersectionObserver(es=>document.getElementById('respire').classList.toggle
   if(!reduce) efeitos.push(f);
 })();
 
-/* ---------- lente da tricoscopia sobre a foto real ---------- */
+/* ---------- lente da tricoscopia (ilustração) ---------- */
 (function(){
-  const box=document.getElementById('scope'), img=document.getElementById('scopeImg'), lens=document.getElementById('scopeLens'), tip=document.getElementById('lensTip');
-  const Z=2.6; let W=0,H=0,L=170, px=.2,py=.82, tx=.2,ty=.82, user=false, visible=false, t=0, src='';
-  const size=()=>{const r=box.getBoundingClientRect(); W=r.width; H=r.height; L=lens.offsetWidth; lens.style.backgroundSize=`${W*Z}px ${H*Z}px`; draw()};
-  const draw=()=>{ if(!W) return; const x=px*W, y=py*H;
-    lens.style.transform=`translate3d(${x-L/2}px,${y-L/2}px,0)`;
-    lens.style.backgroundPosition=`${-(x*Z-L/2)}px ${-(y*Z-L/2)}px`; };
-  const load=()=>{ if(src) return; src=img.currentSrc||img.src; lens.style.backgroundImage=`url("${src}")`; lens.classList.add('on'); size(); };
-  const set=(cx,cy)=>{const r=box.getBoundingClientRect(); tx=clamp((cx-r.left)/r.width,.06,.94); ty=clamp((cy-r.top)/r.height,.05,.95); if(!user){user=true;tip.style.opacity=0}};
-  if(fine){ box.addEventListener('pointermove',e=>set(e.clientX,e.clientY)); box.addEventListener('pointerleave',()=>{user=false}); }
-  else { tip.textContent='Toque na foto para mover a lente'; box.addEventListener('click',e=>set(e.clientX,e.clientY)); }
-  new IntersectionObserver(es=>{visible=es[0].isIntersecting; if(visible){ if(img.complete) load(); else img.addEventListener('load',load,{once:true}); }},{rootMargin:'200px'}).observe(box);
-  new ResizeObserver(size).observe(box);
-  const loop=()=>{ if(visible&&src){
-      if(!user&&!reduce){ t+=.006; tx=.2+Math.sin(t*1.3)*.14; ty=.83+Math.sin(t*2.1)*.08; }
-      const nx=px+(tx-px)*.12, ny=py+(ty-py)*.12;
-      if(Math.abs(nx-px)>.0003||Math.abs(ny-py)>.0003){px=nx;py=ny;draw()} }
+  const box=document.getElementById('lensBox'), base=document.getElementById('hairBase'), lensEl=document.getElementById('lens'), lc=document.getElementById('hairLens'), tip=document.getElementById('lensTip');
+  let seed=7; const R=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+  const fol=[]; const cols=34, rows=21;
+  for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){
+    const x=(i+.5+(R()-.5)*.8)*1000/cols, y=(j+.5+(R()-.5)*.8)*625/rows;
+    const thin=Math.hypot((x-560)/360,(y-300)/220)<1 && R()<.55;
+    const n=thin?1:(R()<.45?2:(R()<.6?3:1)); const hairs=[];
+    for(let k=0;k<n;k++){ const ang=-1.2+(R()-.5)*.9+Math.sin(x/160)*.25, len=(thin?14+R()*16:28+R()*34), w=thin?.55+R()*.35:1.3+R()*1.1;
+      hairs.push({ang,len,w,bend:(R()-.5)*.6,dx:(k-(n-1)/2)*2.2}); }
+    fol.push({x,y,hairs,thin});
+  }
+  const draw=(ctx,W,H,zoom,cx,cy,detail)=>{
+    const sc=Math.max(W/1000,H/625)*zoom; ctx.setTransform(1,0,0,1,0,0);
+    const g=ctx.createLinearGradient(0,0,W,H); g.addColorStop(0,'#efe1ea'); g.addColorStop(1,'#e2d6ee'); ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+    ctx.setTransform(sc,0,0,sc,W/2-cx*sc,H/2-cy*sc);
+    fol.forEach(f=>{
+      if(detail){ctx.fillStyle='rgba(120,90,110,.45)';ctx.beginPath();ctx.ellipse(f.x,f.y,f.hairs.length*1.8+1.6,2.6,-.3,0,7);ctx.fill()}
+      f.hairs.forEach(h=>{ const x0=f.x+h.dx,y0=f.y,x1=x0+Math.cos(h.ang)*h.len,y1=y0+Math.sin(h.ang)*h.len;
+        const mx=(x0+x1)/2+Math.sin(h.ang)*h.len*h.bend*.4, my=(y0+y1)/2-Math.cos(h.ang)*h.len*h.bend*.4;
+        ctx.strokeStyle=detail&&f.thin?'#6c74d9':(h.w>1.9?'#3a2a2c':'#5a4245'); ctx.lineWidth=h.w; ctx.lineCap='round';
+        ctx.beginPath();ctx.moveTo(x0,y0);ctx.quadraticCurveTo(mx,my,x1,y1);ctx.stroke(); });
+    });
+    ctx.setTransform(1,0,0,1,0,0);
+  };
+  const dpr=Math.min(2,devicePixelRatio||1); const bctx=base.getContext('2d'), lctx=lc.getContext('2d');
+  let W=0,H=0,L=180, px=.35,py=.45, tx=.35,ty=.45, user=false, drag=false, visible=false, tA=0, idle=0;
+  const render=()=>{ if(!W) return; lensEl.style.transform=`translate3d(${px*W-L/2}px,${py*H-L/2}px,0)`;
+    // ponto do campo sob a lente (mesma escala usada no desenho de fundo)
+    const sc=Math.max(W/1000,H/625), fx=500+(px*W-W/2)/sc, fy=312.5+(py*H-H/2)/sc;
+    const sB=sc*dpr, zoom=2*sB*625/lc.height; draw(lctx,lc.width,lc.height,zoom,fx,fy,true); };
+  const size=()=>{ const r=box.getBoundingClientRect(); if(!r.width) return; W=r.width; H=r.height;
+    base.width=Math.round(W*dpr); base.height=Math.round(H*dpr); draw(bctx,base.width,base.height,1,500,312.5,false);
+    L=lensEl.getBoundingClientRect().width; lc.width=lc.height=Math.round(L*dpr); render(); };
+  const set=(cx,cy)=>{const r=box.getBoundingClientRect();tx=clamp((cx-r.left)/r.width,.06,.94);ty=clamp((cy-r.top)/r.height,.08,.92);user=true;idle=0;tip.style.opacity=0};
+  box.addEventListener('pointerdown',e=>{drag=true;try{box.setPointerCapture(e.pointerId)}catch(_){ } set(e.clientX,e.clientY)});
+  box.addEventListener('pointermove',e=>{ if(drag||e.pointerType==='mouse') set(e.clientX,e.clientY) });
+  const up=()=>{drag=false}; box.addEventListener('pointerup',up); box.addEventListener('pointercancel',up);
+  box.addEventListener('pointerleave',e=>{ if(e.pointerType==='mouse') user=false });
+  new IntersectionObserver(es=>{visible=es[0].isIntersecting; if(visible&&!W) size()},{rootMargin:'150px'}).observe(box);
+  let lastW=0; new ResizeObserver(()=>{const w=box.getBoundingClientRect().width; if(Math.abs(w-lastW)>1){lastW=w;size()}}).observe(box);
+  if(!fine) tip.textContent='Arraste a lente com o dedo';
+  const loop=()=>{ if(visible&&W){
+      if(user&&!drag&&!fine){ idle++; if(idle>240) user=false; }
+      if(!user&&!reduce){ tA+=.007; tx=.5+Math.sin(tA*1.3)*.3; ty=.5+Math.sin(tA*2.1)*.25; }
+      const nx=px+(tx-px)*(drag?.35:.14), ny=py+(ty-py)*(drag?.35:.14);
+      if(Math.abs(nx-px)>.0004||Math.abs(ny-py)>.0004){px=nx;py=ny;render()} }
     requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 })();
