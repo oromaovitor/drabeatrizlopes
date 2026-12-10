@@ -32,8 +32,8 @@
   "medicalSpecialty":"PrimaryCare",
   "isAcceptingNewPatients":true,
   "location":[
-    {"@type":"Place","name":"Consultório Ipanema","address":{"@type":"PostalAddress","streetAddress":"Rua Visconde de Pirajá, 547, sala 1005 (Ipanema 2000)","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}},
-    {"@type":"Place","name":"Consultório Niterói","address":{"@type":"PostalAddress","streetAddress":"Rua Maestro Felício Toledo, 495, sala 1101, Centro","addressLocality":"Niterói","addressRegion":"RJ","addressCountry":"BR"}}
+    {"@type":"Place","name":"Consultório Ipanema","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"13:00","closes":"18:00"},"address":{"@type":"PostalAddress","streetAddress":"Rua Visconde de Pirajá, 547, sala 1005 (Ipanema 2000)","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"}},
+    {"@type":"Place","name":"Consultório Niterói","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"13:00","closes":"18:00"},"address":{"@type":"PostalAddress","streetAddress":"Rua Maestro Felício Toledo, 495, sala 1101, Centro","addressLocality":"Niterói","addressRegion":"RJ","addressCountry":"BR"}}
   ]
 }
 </script>
@@ -429,14 +429,6 @@ section{position:relative}
 .d.is-in h3::before{background:var(--lav)}
 @media (max-width:860px){ .d-grid{grid-template-columns:1fr 1fr} .d:not(:nth-child(3n+1)){padding-left:0;border-left:0} .d:nth-child(2n){padding-left:20px;border-left:1px solid rgba(63,57,59,.12)} }
 @media (max-width:520px){ .d-grid{grid-template-columns:1fr} .d:nth-child(2n){padding-left:0;border-left:0} .d{padding-right:0} }
-
-/* ---------- depoimentos ---------- */
-.depo .row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.dcard{background:var(--white);border-radius:var(--r);padding:28px;min-height:220px;display:flex;flex-direction:column;border:1px dashed rgba(63,57,59,.25)}
-.dcard q{font-family:var(--serif);font-size:1.5rem;line-height:1.25;quotes:"“" "”";color:var(--ink-2)}
-.dcard small{margin-top:auto;padding-top:16px;color:var(--ink-2)}
-.selo{display:inline-block;background:#FFE58A;color:#4a3d00;font-size:.72rem;font-weight:600;border-radius:99px;padding:.3em .75em;margin-bottom:14px;align-self:flex-start}
-@media (max-width:860px){ .depo .row{grid-template-columns:1fr} .dcard{min-height:150px} }
 
 /* ---------- onde ---------- */
 .onde{background:var(--lilas)}
@@ -1054,17 +1046,7 @@ footer.live .beam{animation-play-state:running}
   </div>
 </section>
 
-<!-- DEPOIMENTOS -->
-<section class="depo sec" id="depoimentos" style="padding-top:0;background:var(--white)">
-  <div class="wrap">
-    <div class="head-row"><div><span class="eyebrow reveal">Depoimentos</span><h2 class="reveal-blur">Quem passou por aqui <em>conta.</em></h2></div></div>
-    <div class="row">
-      <div class="dcard reveal"><span class="selo">adicionado com o site pronto</span><q>Espaço para o depoimento real de uma paciente, com autorização.</q><small>Nome da paciente</small></div>
-      <div class="dcard reveal"><span class="selo">adicionado com o site pronto</span><q>Espaço para o depoimento real de uma paciente, com autorização.</q><small>Nome da paciente</small></div>
-      <div class="dcard reveal"><span class="selo">adicionado com o site pronto</span><q>Ou as avaliações do Google, quando o perfil estiver no ar.</q><small>Google</small></div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ONDE -->
 <section class="onde sec" id="onde">
@@ -1075,13 +1057,13 @@ footer.live .beam{animation-play-state:running}
     <div class="o-grid">
       <article class="ocard reveal">
         <span class="k">Rio de Janeiro</span><h3>Ipanema</h3>
-        <span class="when">Segundas, com hora marcada</span>
+        <span class="when">Segundas · 13h às 18h</span>
         <p>Rua Visconde de Pirajá, 547 (Ipanema 2000)<br>Sala 1005 · Ipanema, Rio de Janeiro</p>
         <div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Rua+Visconde+de+Piraj%C3%A1+547+Ipanema+Rio+de+Janeiro" target="_blank" rel="noopener">Google Maps</a><a href="https://waze.com/ul?q=Rua%20Visconde%20de%20Piraj%C3%A1%20547%20Ipanema%20Rio%20de%20Janeiro&navigate=yes" target="_blank" rel="noopener">Waze</a></div>
       </article>
       <article class="ocard reveal">
         <span class="k">Niterói</span><h3>Centro</h3>
-        <span class="when">Quartas, com hora marcada</span>
+        <span class="when">Quartas · 13h às 18h</span>
         <p>Rua Maestro Felício Toledo, 495<br>Sala 1101 · Centro, Niterói</p>
         <div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Rua+Maestro+Fel%C3%ADcio+Toledo+495+Centro+Niter%C3%B3i" target="_blank" rel="noopener">Google Maps</a><a href="https://waze.com/ul?q=Rua%20Maestro%20Fel%C3%ADcio%20Toledo%20495%20Centro%20Niter%C3%B3i&navigate=yes" target="_blank" rel="noopener">Waze</a></div>
       </article>
@@ -1102,7 +1084,7 @@ footer.live .beam{animation-play-state:running}
     <div class="reveal">
       <details><summary>Como faço para agendar?</summary><div class="ans">Pelo WhatsApp do consultório. É só tocar em qualquer botão de agendar aqui no site, e a mensagem já vai pronta.</div></details>
       <details><summary>Quais as formas de pagamento?</summary><div class="ans">As formas de pagamento são informadas no agendamento, pelo WhatsApp. <span class="pend">a confirmar</span></div></details>
-      <details><summary>Onde fica o consultório?</summary><div class="ans">Em Ipanema (Rua Visconde de Pirajá, 547, sala 1005), às segundas, e no Centro de Niterói (Rua Maestro Felício Toledo, 495, sala 1101), às quartas. Também há consulta online para todo o Brasil.</div></details>
+      <details><summary>Onde fica o consultório?</summary><div class="ans">Em Ipanema (Rua Visconde de Pirajá, 547, sala 1005), às segundas, das 13h às 18h, e no Centro de Niterói (Rua Maestro Felício Toledo, 495, sala 1101), às quartas, das 13h às 18h. Sempre com hora marcada. Também há consulta online para todo o Brasil.</div></details>
       <details><summary>Aceita convênio?</summary><div class="ans">O atendimento é particular.</div></details>
       <details><summary>Precisa de retorno?</summary><div class="ans">Sim. O acompanhamento faz parte do cuidado: os retornos servem para avaliar a evolução e ajustar o plano ao longo do caminho.</div></details>
       <details><summary>Quanto tempo dura a consulta?</summary><div class="ans">A consulta é feita sem pressa, com tempo para conversar, examinar e explicar o plano. <span class="pend">tempo médio a confirmar</span></div></details>
@@ -1137,8 +1119,8 @@ footer.live .beam{animation-play-state:running}
       <div>
         <h4>Atendimento</h4>
         <ul>
-          <li>Ipanema · segundas</li>
-          <li>Niterói · quartas</li>
+          <li>Ipanema · segundas, 13h às 18h</li>
+          <li>Niterói · quartas, 13h às 18h</li>
           <li>Online · todo o Brasil</li>
           <li>Somente particular</li>
         </ul>
@@ -1481,7 +1463,7 @@ new IntersectionObserver(es=>document.getElementById('respire').classList.toggle
 /* ---------- bordas líquidas entre seções ---------- */
 (function(){
   const NS='http://www.w3.org/2000/svg';
-  const pares=[['sobre','frase'],['frase','checklist'],['checklist','consulta'],['hormonal','corpo'],['respire','procedimentos'],['procedimentos','online'],['online','diferenciais'],['depoimentos','onde'],['onde','duvidas'],['agendar','rodape']];
+  const pares=[['sobre','frase'],['frase','checklist'],['checklist','consulta'],['hormonal','corpo'],['respire','procedimentos'],['procedimentos','online'],['online','diferenciais'],['diferenciais','onde'],['onde','duvidas'],['agendar','rodape']];
   const H=120, small=innerWidth<760;
   const drips=pares.map(([a,b])=>{
     const prev=document.getElementById(a), next=document.getElementById(b); if(!prev||!next) return null;
