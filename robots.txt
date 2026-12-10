@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drabeatrizlopes.vercel.app/sitemap.xml
