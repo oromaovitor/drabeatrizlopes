@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dra. Beatriz Lopes · Medicina Regenerativa e Capilar · Rio e Niterói</title>
-<meta name="description" content="Dra. Beatriz Lopes, médica (CRM 52-112711-0). Medicina sob medida: saúde integral, reposição hormonal, queda de cabelo, composição corporal e suplementação individualizada em Ipanema, Niterói e online.">
+<meta name="description" content="Dra. Beatriz Lopes, médica (CRM 52-112711-0 · RQE 41613). Medicina sob medida: saúde integral, reposição hormonal, queda de cabelo, composição corporal e suplementação individualizada em Ipanema, Niterói e online.">
 <meta name="theme-color" content="#EFEEEA">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -27,7 +27,7 @@
   "alternateName":"Beatriz Lopes Silva",
   "description":"Médica com atuação em medicina regenerativa e medicina capilar: saúde integral, reposição hormonal, queda de cabelo e composição corporal.",
   "telephone":"+55 21 99245-2617",
-  "identifier":"CRM 52-112711-0",
+  "identifier":"CRM 52-112711-0 · RQE 41613",
   "sameAs":["https://instagram.com/lopessbia"],
   "medicalSpecialty":"PrimaryCare",
   "isAcceptingNewPatients":true,
@@ -522,6 +522,37 @@ footer.live .beam{animation-play-state:running}
 @keyframes beam{to{translate:420% 0}}
 @media (prefers-reduced-motion:reduce){ .bigname .l{translate:none;opacity:1} footer .beam{display:none} }
 
+
+/* ---------- mitos ---------- */
+.mitos{margin-top:clamp(56px,7vw,96px)}
+.mitos-head h3{font-size:clamp(1.9rem,3vw,2.8rem);margin:.35em 0 clamp(20px,3vw,34px)}
+.mitos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.mito{background:var(--white);border-radius:24px;border:1px solid rgba(63,57,59,.08);overflow:hidden;transition:box-shadow .35s var(--ease-out),background .35s}
+.capilar .mito{background:var(--off)}
+.mito.open{box-shadow:0 30px 60px -38px rgba(95,104,214,.55);background:#fff}
+.mito-q{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:10px 16px;width:100%;padding:24px 24px 22px;min-height:44px}
+.mito-q:focus-visible{outline:2px solid var(--lav-d);outline-offset:-4px;border-radius:24px}
+.mito .tag{grid-column:1/-1;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--oliva)}
+.mito .q{font-family:var(--serif);font-size:clamp(1.45rem,1.8vw,1.75rem);line-height:1.15}
+.mito .plus{width:36px;height:36px;border-radius:50%;background:var(--lilas);position:relative;align-self:end;transition:rotate .35s var(--ease-out),background .3s}
+.mito .plus::before,.mito .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.6px;background:var(--ink);translate:-50% -50%}
+.mito .plus::after{rotate:90deg}
+.mito.open .plus{rotate:45deg;background:var(--ink)}
+.mito.open .plus::before,.mito.open .plus::after{background:var(--off)}
+.mito-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease-out)}
+.mito-a>div{overflow:hidden}
+.mito-a p{margin:0;padding:0 24px 24px;color:var(--ink-2);font-size:.96rem;opacity:0;translate:0 -6px;transition:opacity .35s var(--ease-out) .05s,translate .35s var(--ease-out) .05s}
+.mito.open .mito-a{grid-template-rows:1fr}
+.mito.open .mito-a p{opacity:1;translate:0 0}
+@media (max-width:900px){ .mitos-grid{grid-template-columns:1fr} }
+
+/* ---------- entrada das fotos ---------- */
+.js .ph-reveal{clip-path:inset(100% 0 0 0);will-change:clip-path;transition:clip-path 1.25s cubic-bezier(.77,0,.175,1)}
+.js .ph-reveal img{scale:1.14;transition:scale 1.8s var(--ease-out)}
+.js .ph-reveal.is-in{clip-path:inset(0 0 0 0)}
+.js .ph-reveal.is-in img{scale:1}
+@media (prefers-reduced-motion:reduce){ .js .ph-reveal{clip-path:none} .js .ph-reveal img{scale:1} }
+
 /* ---------- whatsapp flutuante ---------- */
 .wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -10px rgba(0,0,0,.4);transition:opacity .3s var(--ease-out),translate .3s var(--ease-out),scale .15s}
 .wa-float svg{width:28px;height:28px}
@@ -648,7 +679,7 @@ footer.live .beam{animation-play-state:running}
         <span><i></i>Centro · Niterói</span>
         <span><i></i>Online para todo o Brasil</span>
       </div>
-      <p class="crm fade">Dra. Beatriz Lopes · Médica · CRM 52-112711-0</p>
+      <p class="crm fade">Dra. Beatriz Lopes · Médica · CRM 52-112711-0 · RQE 41613</p>
     </div>
 
     <div class="hero-art" id="heroArt">
@@ -733,7 +764,7 @@ footer.live .beam{animation-play-state:running}
     <div class="sobre-photo reveal-photo">
       <div class="aura"></div>
       <div class="frame">
-        <img src="assets/img/dra-beatriz-lopes-apresentacao-900.webp" srcset="assets/img/dra-beatriz-lopes-apresentacao-560.webp 560w, assets/img/dra-beatriz-lopes-apresentacao-900.webp 900w" sizes="(max-width:860px) 88vw, 480px" width="900" height="1125" loading="lazy" alt="Dra. Beatriz Lopes sorrindo, segurando uma mecha do cabelo cacheado">
+        <img src="assets/img/dra-beatriz-lopes-apresentacao-900.webp" srcset="assets/img/dra-beatriz-lopes-apresentacao-560.webp 560w, assets/img/dra-beatriz-lopes-apresentacao-900.webp 900w" sizes="(max-width:860px) 88vw, 480px" width="900" height="1125" loading="lazy" decoding="async" alt="Dra. Beatriz Lopes sorrindo, segurando uma mecha do cabelo cacheado">
       </div>
     </div>
     <div>
@@ -812,7 +843,7 @@ footer.live .beam{animation-play-state:running}
       <article class="step reveal"><svg class="pc" viewBox="0 0 325 287" aria-hidden="true"><use href="#pD" fill="#BBDAD3"/><g fill="#3F393B" opacity=".12"><use href="#pB"/><use href="#pC"/><use href="#pA"/></g></svg><span class="n">04</span><h3>Acompanhamento próximo</h3><p>Retornos e ajustes ao longo do caminho. Você não fica sozinha depois da consulta.</p></article>
     </div>
     <div class="consulta-cta reveal">
-      <img src="assets/img/dra-beatriz-lopes-consultorio-420.webp" srcset="assets/img/dra-beatriz-lopes-consultorio-420.webp 420w, assets/img/dra-beatriz-lopes-consultorio-700.webp 700w" sizes="(max-width:760px) 90vw, 280px" width="420" height="420" loading="lazy" alt="Dra. Beatriz Lopes sorrindo, sentada à mesa do consultório">
+      <img src="assets/img/dra-beatriz-lopes-consultorio-420.webp" srcset="assets/img/dra-beatriz-lopes-consultorio-420.webp 420w, assets/img/dra-beatriz-lopes-consultorio-700.webp 700w" sizes="(max-width:760px) 90vw, 280px" width="420" height="420" loading="lazy" decoding="async" alt="Dra. Beatriz Lopes sorrindo, sentada à mesa do consultório">
       <div>
         <h3>Nada de fórmula pronta. <em>Cada protocolo</em> é feito para você.</h3>
         <p style="color:var(--ink-2)">A consulta é o primeiro passo de todos os tratamentos. Presencial em Ipanema e Niterói, ou online, com a mesma profundidade.</p>
@@ -835,7 +866,7 @@ footer.live .beam{animation-play-state:running}
       <a class="btn reveal" data-wa="capilar" href="#">Quero avaliar meu cabelo <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
     <div class="cap-photo reveal">
-      <img src="assets/img/dra-beatriz-lopes-cabelo-900.webp" srcset="assets/img/dra-beatriz-lopes-cabelo-560.webp 560w, assets/img/dra-beatriz-lopes-cabelo-900.webp 900w" sizes="(max-width:860px) 90vw, 520px" width="900" height="1125" loading="lazy" alt="Dra. Beatriz Lopes segurando o tricoscópio, aparelho da avaliação do couro cabeludo">
+      <img src="assets/img/dra-beatriz-lopes-cabelo-900.webp" srcset="assets/img/dra-beatriz-lopes-cabelo-560.webp 560w, assets/img/dra-beatriz-lopes-cabelo-900.webp 900w" sizes="(max-width:860px) 90vw, 520px" width="900" height="1125" loading="lazy" decoding="async" alt="Dra. Beatriz Lopes segurando o tricoscópio, aparelho da avaliação do couro cabeludo">
     </div>
   </div>
   <div class="wrap lens-row">
@@ -849,6 +880,24 @@ footer.live .beam{animation-play-state:running}
       <div class="lens" id="lens"><canvas id="hairLens"></canvas></div>
       <span class="lens-cap">Ilustração · tricoscopia</span>
       <span class="lens-tip" id="lensTip">Arraste a lente</span>
+    </div>
+  </div>
+
+  <div class="wrap mitos">
+    <div class="mitos-head reveal"><span class="eyebrow">Mitos</span><h3>O que dizem sobre <em>queda de cabelo</em></h3></div>
+    <div class="mitos-grid">
+      <div class="mito reveal">
+        <button class="mito-q" aria-expanded="false"><span class="tag">Mito ou verdade?</span><span class="q">“Queda de cabelo é só genética?”</span><span class="plus" aria-hidden="true"></span></button>
+        <div class="mito-a"><div><p>Nem sempre. Estresse, deficiências nutricionais, alterações hormonais e da tireoide, pós-parto e inflamações do couro cabeludo também causam queda. Por isso a investigação vem antes do tratamento.</p></div></div>
+      </div>
+      <div class="mito reveal">
+        <button class="mito-q" aria-expanded="false"><span class="tag">Mito ou verdade?</span><span class="q">“Cair cabelo todos os dias é sinal de problema?”</span><span class="plus" aria-hidden="true"></span></button>
+        <div class="mito-a"><div><p>Perder alguns fios por dia é normal: o cabelo se renova o tempo todo. O sinal de atenção é quando a queda aumenta muito, os fios afinam ou aparecem falhas.</p></div></div>
+      </div>
+      <div class="mito reveal">
+        <button class="mito-q" aria-expanded="false"><span class="tag">Mito ou verdade?</span><span class="q">“Calvície é coisa de homem?”</span><span class="plus" aria-hidden="true"></span></button>
+        <div class="mito-a"><div><p>Não. A calvície também acontece em mulheres, geralmente como um afinamento difuso no alto da cabeça. Quanto antes ela é avaliada, mais opções de cuidado existem.</p></div></div>
+      </div>
     </div>
   </div>
 </section>
@@ -876,6 +925,24 @@ footer.live .beam{animation-play-state:running}
       <a class="btn reveal" data-wa="hormonal" href="#">Conversar sobre hormônios <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
   </div>
+
+  <div class="wrap mitos">
+    <div class="mitos-head reveal"><span class="eyebrow">Mitos</span><h3>O que dizem sobre <em>hormônios</em></h3></div>
+    <div class="mitos-grid">
+      <div class="mito reveal">
+        <button class="mito-q" aria-expanded="false"><span class="tag">Mito ou verdade?</span><span class="q">“Reposição hormonal engorda?”</span><span class="plus" aria-hidden="true"></span></button>
+        <div class="mito-a"><div><p>O ganho de peso na menopausa costuma vir das próprias mudanças hormonais e do metabolismo. Quando indicada, a reposição é individualizada e acompanhada de perto, junto com alimentação e treino.</p></div></div>
+      </div>
+      <div class="mito reveal">
+        <button class="mito-q" aria-expanded="false"><span class="tag">Mito ou verdade?</span><span class="q">“Toda mulher na menopausa precisa repor hormônios?”</span><span class="plus" aria-hidden="true"></span></button>
+        <div class="mito-a"><div><p>Não. A indicação depende dos sintomas, do histórico e dos exames. Para algumas mulheres faz sentido, para outras não. Isso é decidido na consulta, com calma.</p></div></div>
+      </div>
+      <div class="mito reveal">
+        <button class="mito-q" aria-expanded="false"><span class="tag">Mito ou verdade?</span><span class="q">“Se o exame deu normal, está tudo bem?”</span><span class="plus" aria-hidden="true"></span></button>
+        <div class="mito-a"><div><p>Nem sempre. Um resultado dentro da referência não conta a história toda. A doutora olha os exames junto com os seus sintomas, sua rotina e o seu histórico.</p></div></div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- CORPO -->
@@ -895,7 +962,7 @@ footer.live .beam{animation-play-state:running}
       <a class="btn reveal" data-wa="corpo" href="#">Quero começar meu acompanhamento <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
     <div class="ph reveal">
-      <div class="frame"><img src="assets/img/dra-beatriz-lopes-composicao-corporal-900.webp" srcset="assets/img/dra-beatriz-lopes-composicao-corporal-560.webp 560w, assets/img/dra-beatriz-lopes-composicao-corporal-900.webp 900w" sizes="(max-width:860px) 86vw, 460px" width="900" height="1125" loading="lazy" alt="Dra. Beatriz Lopes alongando ao ar livre, em roupa de treino verde"></div>
+      <div class="frame"><img src="assets/img/dra-beatriz-lopes-composicao-corporal-900.webp" srcset="assets/img/dra-beatriz-lopes-composicao-corporal-560.webp 560w, assets/img/dra-beatriz-lopes-composicao-corporal-900.webp 900w" sizes="(max-width:860px) 86vw, 460px" width="900" height="1125" loading="lazy" decoding="async" alt="Dra. Beatriz Lopes alongando ao ar livre, em roupa de treino verde"></div>
     </div>
   </div>
 </section>
@@ -903,7 +970,7 @@ footer.live .beam{animation-play-state:running}
 <!-- RESPIRE -->
 <section class="respire" id="respire">
   <picture class="bg">
-    <img src="assets/img/dra-beatriz-lopes-rio-alto-1100.webp" srcset="assets/img/dra-beatriz-lopes-rio-alto-800.webp 800w, assets/img/dra-beatriz-lopes-rio-alto-1100.webp 1100w" sizes="(max-width:760px) 100vw, 50vw" width="1100" height="1466" loading="lazy" alt="Dra. Beatriz Lopes na praia, sorrindo, com o Pão de Açúcar ao fundo" id="rioImg">
+    <img src="assets/img/dra-beatriz-lopes-rio-alto-1100.webp" srcset="assets/img/dra-beatriz-lopes-rio-alto-800.webp 800w, assets/img/dra-beatriz-lopes-rio-alto-1100.webp 1100w" sizes="(max-width:760px) 100vw, 50vw" width="1100" height="1466" loading="lazy" decoding="async" alt="Dra. Beatriz Lopes na praia, sorrindo, com o Pão de Açúcar ao fundo" id="rioImg">
   </picture>
   <div class="veil" aria-hidden="true"></div>
   <div class="wrap">
@@ -953,7 +1020,7 @@ footer.live .beam{animation-play-state:running}
   <div class="wrap grid">
     <div style="position:relative">
       <div class="screen reveal">
-        <div class="in"><img src="assets/img/dra-beatriz-lopes-online-900.webp" srcset="assets/img/dra-beatriz-lopes-online-560.webp 560w, assets/img/dra-beatriz-lopes-online-900.webp 900w" sizes="(max-width:860px) 84vw, 500px" width="900" height="562" loading="lazy" alt="Dra. Beatriz Lopes atendendo online pelo notebook, no consultório"><span class="live">Consulta online</span></div>
+        <div class="in"><img src="assets/img/dra-beatriz-lopes-online-900.webp" srcset="assets/img/dra-beatriz-lopes-online-560.webp 560w, assets/img/dra-beatriz-lopes-online-900.webp 900w" sizes="(max-width:860px) 84vw, 500px" width="900" height="562" loading="lazy" decoding="async" alt="Dra. Beatriz Lopes atendendo online pelo notebook, no consultório"><span class="live">Consulta online</span></div>
         <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
     </div>
@@ -1047,7 +1114,7 @@ footer.live .beam{animation-play-state:running}
     <h2 class="reveal-blur" style="margin-top:.4em">Tudo integrado, num <em>só cuidado.</em></h2>
     <p class="reveal">Energia, hormônios, cabelo e corpo conversando entre si. O primeiro passo é uma conversa.</p>
     <a class="btn ring" data-wa="final" href="#" id="finalBtn">Agendar pelo WhatsApp <span class="ar vaga-btn"><span class="vaga" style="display:block;width:70%;aspect-ratio:325/287"><svg viewBox="0 0 325 287" class="sym sym-static" aria-hidden="true"><g fill="url(#gSym)"><use href="#pB"/><use href="#pC"/><use href="#pA"/><use href="#pD"/></g></svg></span></span></a>
-    <p class="crm">Dra. Beatriz Lopes · Médica · CRM 52-112711-0</p>
+    <p class="crm">Dra. Beatriz Lopes · Médica · CRM 52-112711-0 · RQE 41613</p>
   </div>
 </section>
 </main>
@@ -1059,8 +1126,8 @@ footer.live .beam{animation-play-state:running}
     <div class="cols">
       <div>
         <div class="nm">Dra. Beatriz Lopes</div>
-        <p>Medicina Regenerativa e Capilar<br>Médica · CRM 52-112711-0</p>
-        <p style="font-size:.78rem">Pós-graduada em Medicina Regenerativa e em Medicina Capilar. RQE <span class="pend">a confirmar</span></p>
+        <p>Medicina Regenerativa e Capilar<br>Médica · CRM 52-112711-0 · RQE 41613</p>
+        <p style="font-size:.78rem">Pós-graduada em Medicina Regenerativa e em Medicina Capilar.</p>
       </div>
       <div>
         <h4>Atendimento</h4>
@@ -1081,7 +1148,7 @@ footer.live .beam{animation-play-state:running}
     </div>
     <div class="bigname" id="bigname" aria-hidden="true">Dra. Beatriz <i>Lopes</i></div>
     <div class="legal">
-      <span>© <span id="ano">2026</span> Dra. Beatriz Lopes · Responsável técnica: Beatriz Lopes Silva · CRM 52-112711-0</span>
+      <span>© <span id="ano">2026</span> Dra. Beatriz Lopes · Responsável técnica: Beatriz Lopes Silva · CRM 52-112711-0 · RQE 41613</span>
       <span>Site desenvolvido por <a href="https://creativeromao.vercel.app/" target="_blank" rel="noopener">Creative Romão</a></span>
     </div>
   </div>
@@ -1486,6 +1553,22 @@ new IntersectionObserver(es=>document.getElementById('respire').classList.toggle
     el.addEventListener('pointerleave',()=>{el.style.setProperty('--mx','-999px')}); }
   (function loop(now){ if(live&&!reduce){ const W=parseFloat(getComputedStyle(el).getPropertyValue('--bw'))||1000; const per=9000;
     const ph=((now-t0)%per)/per; el.style.setProperty('--bx',(-500+ph*(W+1000))+'px'); } requestAnimationFrame(loop); })(performance.now());
+})();
+
+/* ---------- mitos: abre e fecha ---------- */
+document.querySelectorAll('.mito-q').forEach(b=>b.addEventListener('click',()=>{const m=b.parentElement, o=!m.classList.contains('open'); m.classList.toggle('open',o); b.setAttribute('aria-expanded',o);}));
+document.querySelectorAll('.mitos-grid').forEach(g=>{const f=g.querySelector('.mito'); f.classList.add('open'); f.querySelector('.mito-q').setAttribute('aria-expanded','true');});
+
+/* ---------- entrada das fotos (cortina de baixo pra cima) ---------- */
+(function(){
+  const alvos=['.cap-photo','.consulta-cta img','.corpo .ph .frame','.screen .in','.respire .bg'];
+  const els=[];
+  alvos.forEach(q=>document.querySelectorAll(q).forEach(el=>{
+    if(el.tagName==='IMG'){ const w=document.createElement('div'); w.className='ph-wrap'; w.style.cssText='overflow:hidden;border-radius:18px;line-height:0'; el.parentNode.insertBefore(w,el); w.appendChild(el); el=w; }
+    el.classList.add('ph-reveal'); els.push(el);
+  }));
+  const o=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('is-in'); o.unobserve(e.target);} }),{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(el=>o.observe(el));
 })();
 
 requestAnimationFrame(tick);
