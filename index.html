@@ -517,6 +517,11 @@ footer .legal a{color:#fff}
 .bigname .l.i{font-style:italic}
 .bigname.on .l{translate:0 0;opacity:1}
 .bigname .sp{display:inline-block;width:.22em}
+.mark-wrap{margin-top:56px}
+.mark-wrap .bigname{margin-top:0}
+.bigsub{display:flex;align-items:center;justify-content:flex-end;gap:.6em;font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,4.2vw,3.6rem);line-height:1;color:var(--lilas);margin-top:.15em;opacity:0;translate:0 20px;transition:opacity 1s var(--ease-out) .9s,translate 1s var(--ease-out) .9s}
+.bigsub .dash{width:clamp(40px,8vw,120px);height:1px;background:currentColor;opacity:.6}
+footer.live .bigsub,.bigname.on + .bigsub{opacity:1;translate:0 0}
 footer .beam{position:absolute;top:-35%;left:-40%;width:34%;height:170%;rotate:18deg;background:linear-gradient(90deg,transparent,rgba(192,183,246,.14),transparent);pointer-events:none;animation:beam 12s linear infinite;animation-play-state:paused}
 footer.live .beam{animation-play-state:running}
 @keyframes beam{to{translate:420% 0}}
@@ -631,9 +636,9 @@ footer.live .beam{animation-play-state:running}
 
 <header class="nav" id="nav">
   <div class="bar">
-    <a class="brand" href="#topo" aria-label="Dra. Beatriz Lopes, início">
+    <a class="brand" href="#topo" aria-label="Beatriz Lopes – Medicina Regenerativa, início">
       <svg viewBox="0 0 325 287" aria-hidden="true"><g fill="url(#gSym)"><use href="#pB"/><use href="#pC"/><use href="#pA"/><use href="#pD"/></g></svg>
-      <span>Dra. Beatriz Lopes</span>
+      <span>Beatriz Lopes</span>
     </a>
     <nav aria-label="Principal"><ul>
       <li><a href="#sobre">Sobre</a></li>
@@ -1125,8 +1130,8 @@ footer.live .beam{animation-play-state:running}
   <div class="wrap">
     <div class="cols">
       <div>
-        <div class="nm">Dra. Beatriz Lopes</div>
-        <p>Medicina Regenerativa e Capilar<br>Médica · CRM 52-112711-0 · RQE 41613</p>
+        <div class="nm">Beatriz Lopes</div>
+        <p>Medicina Regenerativa<br>Dra. Beatriz Lopes Silva · Médica · CRM 52-112711-0 · RQE 41613</p>
         <p style="font-size:.78rem">Pós-graduada em Medicina Regenerativa e em Medicina Capilar.</p>
       </div>
       <div>
@@ -1146,9 +1151,11 @@ footer.live .beam{animation-play-state:running}
         </ul>
       </div>
     </div>
-    <div class="bigname" id="bigname" aria-hidden="true">Dra. Beatriz <i>Lopes</i></div>
+    <div class="mark-wrap"><div class="bigname" id="bigname" aria-hidden="true">Beatriz <i>Lopes</i></div>
+    <div class="bigsub"><span class="dash" aria-hidden="true"></span>Medicina Regenerativa</div></div>
+    <p class="sr">Beatriz Lopes – Medicina Regenerativa</p>
     <div class="legal">
-      <span>© <span id="ano">2026</span> Dra. Beatriz Lopes · Responsável técnica: Beatriz Lopes Silva · CRM 52-112711-0 · RQE 41613</span>
+      <span>© <span id="ano">2026</span> Beatriz Lopes – Medicina Regenerativa · Responsável técnica: Dra. Beatriz Lopes Silva · CRM 52-112711-0 · RQE 41613</span>
       <span>Site desenvolvido por <a href="https://creativeromao.vercel.app/" target="_blank" rel="noopener">Creative Romão</a></span>
     </div>
   </div>
