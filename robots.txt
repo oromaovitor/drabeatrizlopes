@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drabeatrizlopes.vercel.app/sitemap.xml
+Sitemap: https://drabeatrizlopes.net.br/sitemap.xml
